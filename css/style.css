@@ -524,6 +524,7 @@ section.dark .placeholder h3 { color: #fff; }
 .org-logo { height: 92px; width: 100%; display: flex; align-items: center; justify-content: center; margin-bottom: 12px; }
 .org-logo img { max-height: 92px; max-width: 90%; object-fit: contain; }
 .org-logo img.wide { max-height: 40px; }
+.org-logo img.uhh { max-height: 80px; width: 100%; }
 .org-card b { font-size: .92rem; line-height: 1.4; color: var(--text-dark); }
 .org-uni { font-size: .82rem; color: var(--text-muted); }
 .org-person { font-size: .88rem; color: var(--text-mid); margin-top: 6px; }
