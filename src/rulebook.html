@@ -1,0 +1,187 @@
+  <header class="hero small">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">[[Home::首頁]]</a> / <a href="competition.html">[[Competition::競賽]]</a> / [[Rulebook::規則手冊]]</div>
+      <h1>[[Competition <span class="grad">Rulebook</span>::競賽<span class="grad">規則手冊</span>]]</h1>
+      <p class="subtitle">[[Official rules for the three EBiM-Lite tracks. If other pages of this website differ from this rulebook, this rulebook prevails.::EBiM-Lite 三個賽道的正式規則。本網站其他頁面與本規則手冊不一致時，以本規則手冊為準。]]</p>
+      <div class="toc">
+        <a href="#overview">[[1. Overview::1. 競賽概覽]]</a>
+        <a href="#track1">[[Track 1 · Cable Routing::Track 1 · 線纜佈線]]</a>
+        <a href="#track2">[[Track 2 · Thermal Pad::Track 2 · 導熱墊取放]]</a>
+        <a href="#track3">[[Track 3 · Service Robot::Track 3 · 服務機器人]]</a>
+        <a href="#general">[[General rules::一般規定]]</a>
+      </div>
+    </div>
+  </header>
+
+  <section id="overview">
+    <div class="container" style="max-width:900px">
+      <div class="section-head reveal">
+        <div class="kicker">[[1. Competition overview::1. 競賽概覽]]</div>
+        <h2>[[Three independent tracks::三個獨立賽道]]</h2>
+        <p>[[This benchmark evaluates autonomous robotic systems across three independent tracks. Each track is ranked separately and no overall ranking is computed. Only full autonomy is evaluated in every track: no teleoperation.::本競賽在三個獨立賽道上評測自主機器人系統。各賽道分開排名，不計算總排名。所有賽道皆僅評測全自主運作，不可人工遙控操作。]]</p>
+      </div>
+      <div class="table-wrap reveal">
+        <table>
+          <thead><tr><th>[[Track::賽道]]</th><th>[[Name::名稱]]</th><th>[[Primary capability::主要能力]]</th></tr></thead>
+          <tbody>
+            <tr><td>Track 1</td><td><a href="#track1">[[Cable Routing::線纜佈線]]</a></td><td>[[Deformable Object Manipulation::可變形物件操作]]</td></tr>
+            <tr><td>Track 2</td><td><a href="#track2">[[Thermal Pad Pick-and-Place::導熱墊取放]]</a></td><td>[[Precision Placement::高精度放置]]</td></tr>
+            <tr><td>Track 3</td><td><a href="#track3">[[Service Robot Challenge::服務機器人挑戰]]</a></td><td>[[Long-Horizon Embodied Manipulation::長程具身操作]]</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="track1">
+    <div class="container" style="max-width:900px">
+      <div class="section-head reveal">
+        <div class="kicker">Track 1</div>
+        <h2>[[Cable Routing::線纜佈線]]</h2>
+        <p>[[The robot must perform cable routing according to the provided routing configuration, fixture sequence and routing direction. Only full autonomy is evaluated.::機器人須依提供的佈線配置、夾具順序與佈線方向完成線纜佈線。僅評測全自主運作。]]</p>
+      </div>
+      <div class="table-wrap reveal">
+        <table>
+          <thead><tr><th>[[Metric::項目]]</th><th>[[Definition::定義]]</th></tr></thead>
+          <tbody>
+            <tr><td>[[Time limit::時間限制]]</td><td>[[60 minutes::60 分鐘]]</td></tr>
+            <tr><td>[[Primary metric::主要指標]]</td><td>[[Completion rate (%)::完成率（%）]]</td></tr>
+            <tr><td>[[Tie-breaker::同分比較]]</td><td>[[Completion time::完成時間]]</td></tr>
+            <tr><td>[[Completion formula::完成率公式]]</td><td>[[Correct prefix fixtures ÷ total fixtures × 100%::自起點起連續正確通過的夾具數 ÷ 夾具總數 × 100%]]</td></tr>
+            <tr><td>[[Rule::規則]]</td><td>[[Only continuous correct routing from the beginning is counted.::只計算自起點起連續正確的佈線。]]</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="track2">
+    <div class="container" style="max-width:900px">
+      <div class="section-head reveal">
+        <div class="kicker">Track 2</div>
+        <h2>[[Thermal Pad Pick-and-Place::導熱墊取放]]</h2>
+        <p>[[The robot must pick a thermal pad and place it on a randomly assigned target location while maintaining correct orientation.::機器人須夾取一片導熱墊，並以正確方向放到隨機指定的目標位置。]]</p>
+      </div>
+      <div class="table-wrap reveal">
+        <table>
+          <thead><tr><th>[[Metric::項目]]</th><th>[[Definition::定義]]</th></tr></thead>
+          <tbody>
+            <tr><td>[[Primary metric::主要指標]]</td><td>[[Valid placement IoU::有效放置 IoU]]</td></tr>
+            <tr><td>[[Score formula::分數公式]]</td><td>[[Pick success × Orientation success × IoU::抓取成功 × 方向正確 × IoU]]</td></tr>
+            <tr><td>[[Pick success::抓取成功]]</td><td>[[0 or 1::0 或 1]]</td></tr>
+            <tr><td>[[Orientation success::方向正確]]</td><td>[[0 or 1::0 或 1]]</td></tr>
+            <tr><td>[[IoU range::IoU 範圍]]</td><td>0.0 – 1.0</td></tr>
+            <tr><td>[[Secondary metric::次要指標]]</td><td>[[Raw IoU::原始 IoU]]</td></tr>
+            <tr><td>[[Tie-breaker::同分比較]]</td><td>[[Completion time::完成時間]]</td></tr>
+            <tr><td>[[Failure condition::失敗條件]]</td><td>[[Wrong orientation results in score = 0::方向錯誤即得 0 分]]</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="track3">
+    <div class="container" style="max-width:900px">
+      <div class="section-head reveal">
+        <div class="kicker">Track 3</div>
+        <h2>[[Service Robot Challenge::服務機器人挑戰]]</h2>
+        <p>[[The robot must complete a full service cycle: table setup, bean recovery and cleanup.::機器人須完成完整的服務流程：布置餐桌、回收咖啡豆與清理。]]</p>
+      </div>
+      <div class="table-wrap reveal" style="margin-bottom:40px">
+        <table>
+          <thead><tr><th>[[Stage::階段]]</th><th>[[Description::內容]]</th><th>[[Max score::滿分]]</th></tr></thead>
+          <tbody>
+            <tr><td>Stage 1</td><td>[[Table setup::布置餐桌]]</td><td>3</td></tr>
+            <tr><td>Stage 2</td><td>[[Bean recovery::回收咖啡豆]]</td><td>4</td></tr>
+            <tr><td>Stage 3</td><td>[[Cleanup::清理]]</td><td>3</td></tr>
+            <tr><td colspan="2"><b>[[Total::總分]]</b></td><td><b>10</b></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="reveal" style="margin-bottom:40px">
+        <h3>[[Stage 1 – Table setup::Stage 1 – 布置餐桌]]</h3>
+        <p><b>[[Objective::目標]][[: ::：]]</b>[[The robot must transport the objects below from the Kitchen Area to the Dining Area. At the beginning of the task, all objects are placed together on a plate in the Kitchen Area.::機器人須將下列物件從廚房區運送到用餐區。任務開始時，所有物件一起放在廚房區的一個盤子上。]]</p>
+        <div class="table-wrap" style="margin:14px 0">
+          <table>
+            <thead><tr><th>[[Object::物件]]</th><th>[[Quantity::數量]]</th></tr></thead>
+            <tbody>
+              <tr><td>[[Cup::杯子]]</td><td>1</td></tr>
+              <tr><td>[[Bowl (containing coffee beans)::碗（裝有咖啡豆）]]</td><td>1</td></tr>
+              <tr><td>[[Spoon::湯匙]]</td><td>1</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>[[Target locations are randomly assigned in the Dining Area.::目標位置在用餐區內隨機指定。]]</p>
+        <ul>
+          <li>[[One location for the cup::杯子一個位置]]</li>
+          <li>[[One location adjacent to the robot head for both the bowl and the spoon::碗和湯匙共用一個位置，位於機器人頭部旁]]</li>
+        </ul>
+        <p>[[The robot must place each object at its assigned location to successfully complete this stage.::機器人須將每個物件放到指定位置，才算完成此階段。]]</p>
+      </div>
+
+      <div class="reveal" style="margin-bottom:40px">
+        <h3>[[Stage 2 – Bean recovery::Stage 2 – 回收咖啡豆]]</h3>
+        <p><b>[[Objective::目標]][[: ::：]]</b>[[The robot must transfer the coffee beans from the bowl into the designated recycling container. The recycling container is located inside the Garbage Collection Area and is equipped with a scale for evaluation.::機器人須將碗中的咖啡豆倒入指定的回收容器。回收容器位於垃圾回收區內，並配有秤供評測使用。]]</p>
+        <div class="formula">[[Recovery ratio::回收比例]] = [[Recovered bean mass ÷ Original bean mass::回收的咖啡豆重量 ÷ 原始咖啡豆重量]]</div>
+        <p>[[Points are awarded in proportion to the percentage of coffee beans recovered. The maximum score for this stage is achieved when all coffee beans are recovered.::依成功回收的咖啡豆比例給分。所有咖啡豆都成功回收時，可得此階段滿分。]]</p>
+        <div class="table-wrap" style="margin:14px 0">
+          <table>
+            <thead><tr><th>[[Recovery ratio::回收比例]]</th><th>[[Awarded score::得分]]</th></tr></thead>
+            <tbody>
+              <tr><td>100%</td><td>[[100% of recovery points::回收分數的 100%]]</td></tr>
+              <tr><td>90%</td><td>[[90% of recovery points::回收分數的 90%]]</td></tr>
+              <tr><td>80%</td><td>[[80% of recovery points::回收分數的 80%]]</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="reveal" style="margin-bottom:40px">
+        <h3>[[Stage 3 – Cleanup::Stage 3 – 清理]]</h3>
+        <p><b>[[Objective::目標]][[: ::：]]</b>[[The robot must return all utensils to the Kitchen Area and place them inside the designated sink region. The sink region is marked by a black rectangular area on the kitchen countertop.::機器人須將所有餐具送回廚房區，並放進指定的水槽區。水槽區以廚房檯面上的黑色矩形區域標示。]]</p>
+        <div class="table-wrap" style="margin:14px 0">
+          <table>
+            <thead><tr><th>[[Requirement::要求]]</th><th>[[Points::分數]]</th></tr></thead>
+            <tbody>
+              <tr><td>[[Cup placed inside the sink region::杯子放進水槽區]]</td><td>1</td></tr>
+              <tr><td>[[Bowl placed inside the sink region::碗放進水槽區]]</td><td>1</td></tr>
+              <tr><td>[[Spoon placed inside the sink region::湯匙放進水槽區]]</td><td>1</td></tr>
+              <tr><td><b>[[Maximum stage score::此階段滿分]]</b></td><td><b>3</b></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>[[The cleanup stage is fully completed when all objects are placed inside the designated sink region.::所有物件都放進指定水槽區時，清理階段才算完全完成。]]</p>
+      </div>
+
+      <div class="reveal">
+        <h3>[[Ranking::排名方式]]</h3>
+        <div class="table-wrap" style="margin:14px 0">
+          <table>
+            <thead><tr><th>[[Priority::優先順序]]</th><th>[[Ranking metric::排名指標]]</th></tr></thead>
+            <tbody>
+              <tr><td>1</td><td>[[Highest completed stage::完成的最高階段]]</td></tr>
+              <tr><td>2</td><td>[[Total score::總分]]</td></tr>
+              <tr><td>3</td><td>[[Completion time::完成時間]]</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="general">
+    <div class="container" style="max-width:900px">
+      <div class="section-head reveal">
+        <div class="kicker">[[General rules::一般規定]]</div>
+        <h2>[[General rules::一般規定]]</h2>
+      </div>
+      <ul class="reveal" style="color:var(--text-mid)">
+        <li><b>[[Independent judging.::獨立評審。]]</b>[[ Rules and scoring criteria are decided independently by the organizing committee and are not influenced by sponsors.::競賽規則與記分標準由組織委員會獨立決定，不受贊助單位影響。]]</li>
+        <li><b>[[Official results.::正式成績。]]</b>[[ Only results from evaluations run by the organizers count.::僅採計主辦單位執行評測所得的成績。]]</li>
+        <li><b>[[Full autonomy.::全自主。]]</b>[[ All tracks are full autonomy only; no teleoperation.::所有賽道皆僅限全自主運作，不可人工遙控操作。]]</li>
+        <li><b>[[Changes.::異動。]]</b>[[ The organizers may adjust the schedule and rules and will notify registered teams.::主辦單位得調整時程與規則，並通知已報名隊伍。]]</li>
+      </ul>
+      <p class="reveal" style="color:var(--text-mid)">[[Eligibility, schedule and course requirements: see <a href="competition.html#participation">Competition</a>. Questions: <a href="mailto:ebim.light@ebim-benchmark.org">ebim.light@ebim-benchmark.org</a>.::參賽資格、賽程與完課門檻請見<a href="competition.html#participation">競賽頁</a>。有問題請來信 <a href="mailto:ebim.light@ebim-benchmark.org">ebim.light@ebim-benchmark.org</a>。]]</p>
+    </div>
+  </section>

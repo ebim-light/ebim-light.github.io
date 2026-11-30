@@ -5,7 +5,7 @@
       <p class="subtitle">[[Three tracks on a low-cost mobile bimanual robot, evaluated with full autonomy from Isaac Sim to the real world.::在低成本移動式雙臂機器人上進行三個賽道，從 Isaac Sim 到真實世界，全程以全自主方式評測。]]</p>
       <div class="btn-row" style="margin-bottom:28px">
         <a class="btn btn-primary" href="register.html">[[Register::報名]]</a>
-        <a class="btn btn-ghost" href="https://docs.google.com/document/d/1Wn2YVd7OvsSte6D-39lu3xDf3WS5N4zPgAt8QsNSDls/edit" target="_blank" rel="noopener">[[Rulebook ↗::規則手冊 ↗]]</a>
+        <a class="btn btn-ghost" href="rulebook.html">[[Rulebook::規則手冊]]</a>
       </div>
       <div class="toc">
         <a href="#why">[[Why this benchmark::為什麼辦這個競賽]]</a>
@@ -68,7 +68,7 @@
             <tr><td><b>Track 1</b></td><td>[[Cable Routing &amp; Plugging, 30-minute limit::線纜佈線與插接，限時 30 分鐘]]</td><td>[[Cable Routing on a scaled-down 20 × 20 cm board, 60-minute limit::於縮小的 20 × 20 cm 板上佈線，限時 60 分鐘]]</td></tr>
             <tr><td><b>Track 2</b></td><td>[[Thermal pad placement, P × O × IoU::導熱墊放置，P × O × IoU]]</td><td>[[Same scoring; only 3 memory modules as candidate targets::相同計分；候選目標只有 3 條記憶體模組]]</td></tr>
             <tr><td><b>Track 3</b></td><td>[[Assisted Living &amp; Feeding: 4 stages incl. feeding, max 16 pts::輔助生活與餵食：含餵食共 4 階段，滿分 16 分]]</td><td>[[Service Robot Challenge: 3 stages (no feeding), max 10 pts::服務機器人挑戰：3 階段（無餵食），滿分 10 分]]</td></tr>
-            <tr><td><b>[[Metrics::指標]]</b></td><td>[[Outcome (ranked) + process + safety gates::結果（排名）+ 過程 + 安全門檻]]</td><td>[[Primary metric + tie-breaker; see the <a href="https://docs.google.com/document/d/1Wn2YVd7OvsSte6D-39lu3xDf3WS5N4zPgAt8QsNSDls/edit" target="_blank" rel="noopener">rulebook</a>::主要指標 + 同分比較；詳見<a href="https://docs.google.com/document/d/1Wn2YVd7OvsSte6D-39lu3xDf3WS5N4zPgAt8QsNSDls/edit" target="_blank" rel="noopener">規則手冊</a>]]</td></tr>
+            <tr><td><b>[[Metrics::指標]]</b></td><td>[[Outcome (ranked) + process + safety gates::結果（排名）+ 過程 + 安全門檻]]</td><td>[[Primary metric + tie-breaker; see the <a href="rulebook.html">rulebook</a>::主要指標 + 同分比較；詳見<a href="rulebook.html">規則手冊</a>]]</td></tr>
             <tr><td><b>[[Resources for teams::隊伍資源]]</b></td><td>[[Compute grants from partners::合作夥伴提供的算力補助]]</td><td>[[NVIDIA DLI courses and sponsored GPU compute; real robots for the top 15 teams::NVIDIA DLI 課程與贊助 GPU 算力；前 15 隊取得實體機器人]]</td></tr>
           </tbody>
         </table>
@@ -129,7 +129,7 @@
       <div class="grid g3">
         <div class="card reveal"><div class="num">01</div><h3>[[Task suite::任務組]]</h3><p>[[Cable routing, thermal pad pick-and-place and a long-horizon service cycle.::線纜佈線、導熱墊取放與長程服務流程。]]</p></div>
         <div class="card reveal"><div class="num">02</div><h3>[[Metrics::評測指標]]</h3><p>[[A primary metric and a tie-breaker per track (see Tasks below).::每個賽道有主要指標與同分比較（見下方賽道任務）。]]</p>
-          <p style="margin:10px 0 0">[[Full details, including process and safety rules, are in the <a href="https://docs.google.com/document/d/1Wn2YVd7OvsSte6D-39lu3xDf3WS5N4zPgAt8QsNSDls/edit" target="_blank" rel="noopener">rulebook ↗</a>.::完整細節（含過程與安全規定）以<a href="https://docs.google.com/document/d/1Wn2YVd7OvsSte6D-39lu3xDf3WS5N4zPgAt8QsNSDls/edit" target="_blank" rel="noopener">規則手冊 ↗</a>為準。]]</p></div>
+          <p style="margin:10px 0 0">[[Full details, including process and safety rules, are in the <a href="rulebook.html">rulebook</a>.::完整細節（含過程與安全規定）以<a href="rulebook.html">規則手冊</a>為準。]]</p></div>
         <div class="card reveal"><div class="num">03</div><h3>[[Sim-to-real protocol::模擬到實機流程]]</h3><p>[[Same tasks and scoring rules in Isaac Sim and on the real robot.::Isaac Sim 與實機使用相同任務與計分規則。]]</p></div>
         <div class="card reveal"><div class="num">04</div><h3>[[Low-cost open hardware::低成本開源硬體]]</h3><p>[[Two SO-ARM101 arms on a TurtleBot 4.::TurtleBot 4 搭載兩支 SO-ARM101。]]</p></div>
         <div class="card reveal"><div class="num">05</div><h3>[[Leaderboard::排行榜]]</h3><p>[[Simulation and real-world results on a leaderboard.::模擬與實機成績都會列在排行榜上。]]</p></div>
@@ -180,7 +180,7 @@
             </div>
             <p>[[A board with 10 fixtures. Fixtures 1–6 are routed correctly, #7 is missed, and 8–10 are routed correctly afterwards.::假設板上有 10 個夾具：第 1–6 個正確，第 7 個錯誤，之後第 8–10 個雖然正確。]]</p>
             <p><b>Prefix = 6 → [[completion rate::完成率]] = 6 ÷ 10 = 60%</b>[[. Fixtures 8–10 do not count.::，第 8–10 個不計分。]]</p>
-            <p class="ex-note">[[Illustrative example only. The <a href="https://docs.google.com/document/d/1Wn2YVd7OvsSte6D-39lu3xDf3WS5N4zPgAt8QsNSDls/edit" target="_blank" rel="noopener">rulebook</a> is authoritative.::僅為示意範例，正式細節以<a href="https://docs.google.com/document/d/1Wn2YVd7OvsSte6D-39lu3xDf3WS5N4zPgAt8QsNSDls/edit" target="_blank" rel="noopener">規則手冊</a>為準。]]</p>
+            <p class="ex-note">[[Illustrative example only. The <a href="rulebook.html">rulebook</a> is authoritative.::僅為示意範例，正式細節以<a href="rulebook.html">規則手冊</a>為準。]]</p>
           </div>
         </div>
         <div>
@@ -227,7 +227,7 @@
               </table>
             </div>
             <p style="margin-top:10px">[[If two teams tie on P × O × IoU, raw IoU decides, then completion time.::若兩隊 P × O × IoU 同分，先比原始 IoU，再比完成時間。]]</p>
-            <p class="ex-note">[[Illustrative example only. The <a href="https://docs.google.com/document/d/1Wn2YVd7OvsSte6D-39lu3xDf3WS5N4zPgAt8QsNSDls/edit" target="_blank" rel="noopener">rulebook</a> is authoritative.::僅為示意範例，正式細節以<a href="https://docs.google.com/document/d/1Wn2YVd7OvsSte6D-39lu3xDf3WS5N4zPgAt8QsNSDls/edit" target="_blank" rel="noopener">規則手冊</a>為準。]]</p>
+            <p class="ex-note">[[Illustrative example only. The <a href="rulebook.html">rulebook</a> is authoritative.::僅為示意範例，正式細節以<a href="rulebook.html">規則手冊</a>為準。]]</p>
           </div>
         </div>
         <div>
@@ -272,7 +272,7 @@
                 </table>
               </div>
               <p style="margin-top:10px">[[Teams are compared first by the highest completed stage, then by total score, then by completion time.::排名時先比完成的最高階段，再比總分，最後比完成時間。]]</p>
-              <p class="ex-note">[[Illustrative example only. The <a href="https://docs.google.com/document/d/1Wn2YVd7OvsSte6D-39lu3xDf3WS5N4zPgAt8QsNSDls/edit" target="_blank" rel="noopener">rulebook</a> is authoritative.::僅為示意範例，正式細節以<a href="https://docs.google.com/document/d/1Wn2YVd7OvsSte6D-39lu3xDf3WS5N4zPgAt8QsNSDls/edit" target="_blank" rel="noopener">規則手冊</a>為準。]]</p>
+              <p class="ex-note">[[Illustrative example only. The <a href="rulebook.html">rulebook</a> is authoritative.::僅為示意範例，正式細節以<a href="rulebook.html">規則手冊</a>為準。]]</p>
             </div>
           </div>
           <figure class="fig"><img src="{{root}}img/arena-overview.jpg" alt="[[Service arena overview::服務場地全景]]" loading="lazy" /><figcaption>[[Kitchen, Dining and Garbage Collection areas::廚房區、用餐區與垃圾回收區]]</figcaption></figure>
@@ -427,7 +427,7 @@
       </div>
       <div class="btn-row reveal">
         <a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSem-YT2w8azXeOMeV2HodeXUucm6FGNrucRZqqLgX75U6WFmA/viewform" target="_blank" rel="noopener">[[Registration form ↗::前往報名表 ↗]]</a>
-        <a class="btn btn-outline" href="https://docs.google.com/document/d/1Wn2YVd7OvsSte6D-39lu3xDf3WS5N4zPgAt8QsNSDls/edit" target="_blank" rel="noopener">[[Rulebook ↗::規則手冊 ↗]]</a>
+        <a class="btn btn-outline" href="rulebook.html">[[Rulebook::規則手冊]]</a>
       </div>
     </div>
   </section>
@@ -546,7 +546,7 @@
       <div class="grid g2">
         <div class="card reveal"><h3>[[Independent judging::獨立評審]]</h3><p>[[Rules and scoring criteria are decided independently by the organizing committee and are not influenced by sponsors.::競賽規則與記分標準由組織委員會獨立決定，不受贊助單位影響。]]</p></div>
         <div class="card reveal"><h3>[[Official results::正式成績]]</h3><p>[[Only results from evaluations run by the organizers count.::僅採計主辦單位執行評測所得的成績。]]</p></div>
-        <div class="card reveal"><h3>[[Rulebook::規則手冊]]</h3><p>[[Full details, including process and safety rules, are in the official <a href="https://docs.google.com/document/d/1Wn2YVd7OvsSte6D-39lu3xDf3WS5N4zPgAt8QsNSDls/edit" target="_blank" rel="noopener">rulebook ↗</a>. If this page and the rulebook differ, the rulebook prevails.::完整細節（含過程與安全規定）以正式<a href="https://docs.google.com/document/d/1Wn2YVd7OvsSte6D-39lu3xDf3WS5N4zPgAt8QsNSDls/edit" target="_blank" rel="noopener">規則手冊 ↗</a>為準；本頁與規則手冊不一致時，以規則手冊為準。]]</p></div>
+        <div class="card reveal"><h3>[[Rulebook::規則手冊]]</h3><p>[[Full details, including process and safety rules, are in the official <a href="rulebook.html">rulebook</a>. If this page and the rulebook differ, the rulebook prevails.::完整細節（含過程與安全規定）以正式<a href="rulebook.html">規則手冊</a>為準；本頁與規則手冊不一致時，以規則手冊為準。]]</p></div>
         <div class="card reveal"><h3>[[Changes::異動]]</h3><p>[[The organizers may adjust the schedule and rules and will notify registered teams.::主辦單位得調整時程與規則，並通知已報名隊伍。]]</p></div>
       </div>
     </div>

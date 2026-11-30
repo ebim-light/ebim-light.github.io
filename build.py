@@ -42,6 +42,8 @@ PAGES = {
                  '[[Partners and supporters of EBiM-Lite 2026.::EBiM-Lite 2026 的合作夥伴與支持單位。]]'),
     'openday': ('openday.html', '[[Open Day::開放參觀日]] · EBiM-Lite 2026',
                 '[[EBiM-Lite 2026 Open Day.::EBiM-Lite 2026 開放參觀日。]]'),
+    'rulebook': ('rulebook.html', '[[Rulebook::規則手冊]] · EBiM-Lite 2026',
+                 '[[Official rules for the three EBiM-Lite 2026 tracks: cable routing, thermal pad pick-and-place and the service robot challenge.::EBiM-Lite 2026 三個賽道的正式規則：線纜佈線、導熱墊取放與服務機器人挑戰。]]'),
     'faq': ('faq.html', '[[FAQ::常見問題]] · EBiM-Lite 2026',
             '[[Frequently asked questions about EBiM-Lite 2026.::EBiM-Lite 2026 常見問題。]]'),
     'contact': ('contact.html', '[[Contact::聯絡我們]] · EBiM-Lite 2026',
@@ -74,6 +76,7 @@ NAV = [
                 ('[[Submission::提交方式]]', 'competition.html#submission'),
         ('[[Prizes::獎品]]', 'competition.html#awards'),
         ('[[General Rules::一般規定]]', 'competition.html#rules'),
+        ('[[Rulebook::規則手冊]]', 'rulebook.html'),
         ('[[Final Results::決賽結果]]', 'results.html'),
     ]),
     ('[[Workshop::工作坊]]', 'workshop.html', 'workshop', [
@@ -155,6 +158,7 @@ FOOTER = '''<footer>
             <li><a href="register.html">[[Register::報名]]</a></li>
             <li><a href="competition.html#participation">[[Compete::參賽辦法]]</a></li>
             <li><a href="workshop.html#posters">[[Submit a Poster::投稿海報]]</a></li>
+            <li><a href="rulebook.html">[[Rulebook::規則手冊]]</a></li>
             <li><a href="faq.html">[[FAQ::常見問題]]</a></li>
             <li><a href="contact.html">[[Contact Us::聯絡我們]]</a></li>
             <li><a href="mailto:ebim.light@ebim-benchmark.org">ebim.light@ebim-benchmark.org</a></li>
