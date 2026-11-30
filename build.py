@@ -15,7 +15,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 SITE_URL = 'https://ebim-lite.github.io/'
 GA_ID = 'G-GD01VQ840G'  # Google Analytics 4 measurement ID (G-XXXXXXXXXX); empty = no tracking
-ASSET_VERSION = '11'
+ASSET_VERSION = '12'
 
 LANGS = {
     'en': {'dir': '', 'root': '', 'html_lang': 'en', 'idx': 0},
@@ -155,6 +155,7 @@ FOOTER = '''<footer>
             <li><a href="workshop.html#posters">[[Submit a Poster::投稿海報]]</a></li>
             <li><a href="faq.html">[[FAQ::常見問題]]</a></li>
             <li><a href="contact.html">[[Contact Us::聯絡我們]]</a></li>
+            <li><a href="mailto:ebim.light@ebim-benchmark.org">ebim.light@ebim-benchmark.org</a></li>
           </ul>
         </div>
       </div>
