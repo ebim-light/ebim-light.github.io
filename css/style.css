@@ -548,3 +548,4 @@ html[lang^="zh"] .card p, html[lang^="zh"] .card li { font-size: 1rem; line-heig
 html[lang^="zh"] .section-head p { line-height: 1.85; }
 html[lang^="zh"] .section-head .kicker, html[lang^="zh"] .stage-card .stage-label, html[lang^="zh"] .eyebrow { letter-spacing: .08em; }
 html[lang^="zh"] td, html[lang^="zh"] th { line-height: 1.7; }
+.org-logo.org-name { font-size: 1.8rem; font-weight: 800; letter-spacing: .04em; color: var(--text-dark); }

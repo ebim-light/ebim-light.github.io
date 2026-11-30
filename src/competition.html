@@ -5,7 +5,7 @@
       <p class="subtitle">[[Three tracks on a low-cost mobile bimanual robot, evaluated with full autonomy from Isaac Sim to the real world.::在低成本移動式雙臂機器人上進行三個賽道，從 Isaac Sim 到真實世界，全程以全自主方式評測。]]</p>
       <div class="btn-row" style="margin-bottom:28px">
         <a class="btn btn-primary" href="register.html">[[Register::報名]]</a>
-        <a class="btn btn-ghost" href="#code">[[Get the Code::取得程式碼]]</a>
+        <a class="btn btn-ghost" href="https://docs.google.com/document/d/1Wn2YVd7OvsSte6D-39lu3xDf3WS5N4zPgAt8QsNSDls/edit" target="_blank" rel="noopener">[[Rulebook ↗::規則手冊 ↗]]</a>
       </div>
       <div class="toc">
         <a href="#why">[[Why this benchmark::為什麼辦這個競賽]]</a>
@@ -15,13 +15,15 @@
         <a href="#tracks">[[Tasks::賽道任務]]</a>
         <a href="#platform">[[Platform::平台]]</a>
         <a href="#arena">[[Arena::場地]]</a>
-        <a href="#sites">[[Validation sites::驗證站]]</a>
+        <a href="#sites">[[Real-robot venues::實機場地]]</a>
         <a href="#architecture">[[Architecture::競賽架構]]</a>
-        <a href="#participation">[[Participation::參賽辦法]]</a>
+        <a href="#participation">[[Eligibility::參賽資格]]</a>
+        <a href="#courses">[[Course requirement::完課門檻]]</a>
         <a href="#timeline">[[Timeline::時程]]</a>
         <a href="#code">[[Get the code::取得程式碼]]</a>
         <a href="#submission">[[Submission::提交方式]]</a>
-        <a href="#awards">[[Awards::獎項]]</a>
+        <a href="#awards">[[Prizes::獎品]]</a>
+        <a href="#rules">[[General rules::一般規定]]</a>
       </div>
     </div>
   </header>
@@ -31,11 +33,11 @@
     <div class="container">
       <div class="section-head reveal" style="max-width:860px">
         <div class="kicker">[[Why this benchmark::為什麼辦這個競賽]]</div>
-        <h2>[[Physical AI learning and development for all university and industry learners::讓所有大學與產業學習者都能投入 Physical AI 的學習與開發]]</h2>
+        <h2>[[A lightweight, low-cost version of the international EBiM competition::國際賽 EBiM 的輕量、低成本版本]]</h2>
         <p>[[EBiM-Lite is the dual SO-101 adaptation of the EBiM (Embodied Bimanual Manipulation) benchmark. It adapts the three tracks of
           the full benchmark and runs them on open-source, low-cost hardware so that more university teams can take part.
-          Teams learn in simulation, then the best policies are validated across sites and evaluated on real robots.::EBiM-Lite 是 EBiM（具身雙臂操作）Benchmark 的雙 SO-101 版本。它改編完整版的三個賽道，
-          並改用開源低成本硬體，讓更多大學團隊能參加。隊伍先在模擬中學習，表現最好的策略再經跨站驗證，最後在真實機器人上評測。]]</p>
+          Teams develop robot algorithms for cable routing, thermal pad pick-and-place, and long-horizon placement and pickup (such as table items or logistics items): first in simulation, then on the real robot.::EBiM-Lite 是 EBiM（具身雙臂操作）Benchmark 的雙 SO-101 版本。它改編完整版的三個賽道，
+          並改用開源低成本硬體，讓更多大學團隊能參加。競賽團隊將開發能自主完成線纜佈線、導熱墊取放或長程的物品放置與拾取（如餐桌物件或物流物件）的機器人演算法：先在模擬環境中進行，再到實體機器人上驗證。]]</p>
       </div>
       <div class="grid g3">
         <div class="card reveal"><div class="icon">{{icon:bot}}</div><h3>[[Full autonomy only::僅限全自主]]</h3><p>[[No teleoperation. Only full autonomy is evaluated.::不可遙控操作，只評全自主運作。]]</p></div>
@@ -58,16 +60,16 @@
           <thead><tr><th></th><th>[[EBiM 2026 (full)::EBiM 2026（完整版）]]</th><th>EBiM-Lite 2026</th></tr></thead>
           <tbody>
             <tr><td><b>[[Robot::機器人]]</b></td><td>Mobile FR3 Duo</td><td>[[TurtleBot 4 + 2 × SO-ARM101 (6-DoF)::TurtleBot 4 + 2 × SO-ARM101（六軸）]]</td></tr>
-            <tr><td><b>[[Participants::參賽對象]]</b></td><td>[[Open worldwide::全球開放]]</td><td>[[University and industry learners in Taiwan::台灣的大學與產業學習者]]</td></tr>
+            <tr><td><b>[[Participants::參賽對象]]</b></td><td>[[Open worldwide::全球開放]]</td><td>[[University students in Taiwan (any background)::台灣大專院校學生（不限背景）]]</td></tr>
             <tr><td><b>[[Simulation::模擬]]</b></td><td>Isaac Sim / MuJoCo / Genesis</td><td>Isaac Sim / Isaac Lab</td></tr>
-            <tr><td><b>[[Validation sites::驗證站]]</b></td><td>[[Hamburg, Munich, Shanghai::漢堡、慕尼黑、上海]]</td><td>[[Taipei/Taoyuan, Tainan/Kaohsiung, Hsinchu (TBC)::台北／桃園、台南／高雄、新竹（待確認）]]</td></tr>
-            <tr><td><b>[[Final::決賽]]</b></td><td>[[Real-world validation at partner labs::於合作實驗室進行實機驗證]]</td><td>[[Real-robot final at GTC Taipei, mid-May 2027::2027 年 5 月中 GTC Taipei 實機決賽]]</td></tr>
+            <tr><td><b>[[Real-robot venues::實機場地]]</b></td><td>[[Hamburg, Munich, Shanghai::漢堡、慕尼黑、上海]]</td><td>[[Designated venues (to be announced)::指定場地（另行公告）]]</td></tr>
+            <tr><td><b>[[Final::決賽]]</b></td><td>[[Real-world validation at partner labs::於合作實驗室進行實機驗證]]</td><td>[[Real-robot final in Taipei, late May 2027::2027 年 5 月底於台北舉行實機決賽]]</td></tr>
             <tr><td><b>[[Arena::場地]]</b></td><td>[[150 cm aisles::150 cm 走道]]</td><td>[[100 cm aisles, Moxboda tables (H 30 cm, Ø 70 cm)::100 cm 走道、Moxboda 圓桌（高 30 cm、直徑 70 cm）]]</td></tr>
             <tr><td><b>Track 1</b></td><td>[[Cable Routing &amp; Plugging, 30-minute limit::線纜佈線與插接，限時 30 分鐘]]</td><td>[[Cable Routing on a scaled-down 20 × 20 cm board, 60-minute limit::於縮小的 20 × 20 cm 板上佈線，限時 60 分鐘]]</td></tr>
             <tr><td><b>Track 2</b></td><td>[[Thermal pad placement, P × O × IoU::導熱墊放置，P × O × IoU]]</td><td>[[Same scoring; only 3 memory modules as candidate targets::相同計分；候選目標只有 3 條記憶體模組]]</td></tr>
             <tr><td><b>Track 3</b></td><td>[[Assisted Living &amp; Feeding: 4 stages incl. feeding, max 16 pts::輔助生活與餵食：含餵食共 4 階段，滿分 16 分]]</td><td>[[Service Robot Challenge: 3 stages (no feeding), max 10 pts::服務機器人挑戰：3 階段（無餵食），滿分 10 分]]</td></tr>
-            <tr><td><b>[[Metrics::指標]]</b></td><td>[[Outcome (ranked) + process + safety gates::結果（排名）+ 過程 + 安全門檻]]</td><td>[[Primary metric + tie-breaker; process/safety metrics TBA::主要指標 + 同分比較；過程與安全指標待公布]]</td></tr>
-            <tr><td><b>[[Resources for teams::隊伍資源]]</b></td><td>[[Compute grants from partners::合作夥伴提供的算力補助]]</td><td>[[DLI courses, Brev credits, GPU hours, DGX Spark/RTX loan, robots for selected teams::DLI 課程、Brev 額度、GPU 時數、DGX Spark/RTX 出借，入選隊伍提供機器人]]</td></tr>
+            <tr><td><b>[[Metrics::指標]]</b></td><td>[[Outcome (ranked) + process + safety gates::結果（排名）+ 過程 + 安全門檻]]</td><td>[[Primary metric + tie-breaker; see the <a href="https://docs.google.com/document/d/1Wn2YVd7OvsSte6D-39lu3xDf3WS5N4zPgAt8QsNSDls/edit" target="_blank" rel="noopener">rulebook</a>::主要指標 + 同分比較；詳見<a href="https://docs.google.com/document/d/1Wn2YVd7OvsSte6D-39lu3xDf3WS5N4zPgAt8QsNSDls/edit" target="_blank" rel="noopener">規則手冊</a>]]</td></tr>
+            <tr><td><b>[[Resources for teams::隊伍資源]]</b></td><td>[[Compute grants from partners::合作夥伴提供的算力補助]]</td><td>[[NVIDIA DLI courses and sponsored GPU compute; real robots for the top 15 teams::NVIDIA DLI 課程與贊助 GPU 算力；前 15 隊取得實體機器人]]</td></tr>
           </tbody>
         </table>
       </div>
@@ -79,26 +81,39 @@
     <div class="container">
       <div class="section-head reveal">
         <div class="kicker">[[Three-stage mechanism::三階段機制]]</div>
-        <h2>[[Simulation → Cross-Site Validation → Real-World Evaluation::模擬 → 跨站驗證 → 實機評測]]</h2>
+        <h2>[[Three stages::三階段賽程]]</h2>
+        <p>[[Registration opens in December 2026. Deadlines and announcement dates follow the official schedule below.::賽程預計於 2026 年 12 月受理報名。報名截止日、模擬交件截止日及晉級名單公布日，請以正式賽程公告為準。]]</p>
       </div>
       <div class="grid g3">
         <div class="card stage-card reveal">
           <div class="num">I</div>
-          <div class="stage-label">[[Simulation::模擬賽]]</div>
-          <div class="when">[[Pre-selection Feb 25 – Mar 25, 2027::初選 2027/02/25 – 03/25]]</div>
-          <p>[[Compete virtually in Isaac Lab on deterministic simulation tasks.::在 Isaac Lab 以確定性模擬任務線上競賽。]]</p>
+          <div class="stage-label">[[Registration &amp; basic training::報名與基礎培訓]]</div>
+          <div class="when">[[Register by Dec 31, 2026 · Courses by Feb 28, 2027::2026/12/31 截止報名 · 2027/2/28 完課]]</div>
+          <ul>
+            <li>[[Register as a team with the student roster, advisor and contact details.::組隊報名，備妥學生名冊、指導老師及聯絡資料。]]</li>
+            <li>[[Complete the designated courses per the <a href="#courses">course requirement</a> and keep completion records. How to submit proof will be announced.::依<a href="#courses">完課門檻</a>完成指定課程，並保留完課紀錄。完課證明的繳交方式另行公告。]]</li>
+            <li>[[Eligible teams that meet the course requirement qualify for the simulation pre-selection and sponsored GPU compute.::符合組隊資格並達到完課門檻，即可取得參加模擬初選的資格及活動贊助 GPU 算力。]]</li>
+          </ul>
         </div>
         <div class="card stage-card reveal">
           <div class="num">II</div>
-          <div class="stage-label">[[Cross-site validation::跨站驗證]]</div>
-          <div class="when">[[Mar – May 2027::2027/03 – 05]]</div>
-          <p>[[About 10 selected teams get hardware and run offline preliminary rounds at validation sites in Taiwan.::約 10 支入選隊伍取得硬體，在台灣各驗證站進行線下預賽。]]</p>
+          <div class="stage-label">[[Online simulation pre-selection::線上模擬初選]]</div>
+          <div class="when">[[Feb – Mar 2027::2027/02 – 03]]</div>
+          <ul>
+            <li>[[Earn the designated OpenUSD certification.::取得指定 OpenUSD 認證（Certification）。]]</li>
+            <li>[[Develop and test an autonomous control policy in Isaac Lab and submit a runnable simulation entry. Submission method, file format and number of resubmissions will be announced.::在 Isaac Lab 開發並測試自主控制策略，提交可執行的模擬作品。提交方式、檔案格式與重交次數另行公告。]]</li>
+            <li>[[9 teams advance to the real-robot stage based on simulation results. Another 6 teams are selected through a repechage / wildcard round; rules will be announced.::依模擬表現遴選 9 隊進入實機階段。另有 6 隊將透過復活賽、外卡資格賽徵選，徵選規則另行公告。]]</li>
+          </ul>
         </div>
         <div class="card stage-card reveal">
           <div class="num">III</div>
-          <div class="stage-label">[[Real-world final::實機決賽]]</div>
-          <div class="when">[[Mid-May 2027 · GTC Taipei::2027 年 5 月中 · GTC Taipei]]</div>
-          <p>[[Real-robot final, workshop, awards for the top 3 teams and a benchmark report.::實機決賽、工作坊、前三名頒獎與 Benchmark 報告。]] <a href="workshop.html">[[Workshop →::工作坊 →]]</a></p>
+          <div class="stage-label">[[Real-robot validation &amp; final::實機驗證與決賽]]</div>
+          <div class="when">[[Mar – May 2027 · Final submission May 18 · Final late May::2027/03 – 05 · 5/18 最終交件 · 5 月底決賽]]</div>
+          <ul>
+            <li>[[Selected teams test the bimanual robot at designated venues, submit their final control policy, and complete the autonomous tasks of all tracks on the real robot.::入選隊伍在指定場地測試雙臂機器人，提交最終版控制策略，並以實機完成所有賽道的自主任務。]]</li>
+            <li>[[The final is planned in Taipei; exact date, venue and test slots will be announced.::決賽規劃於臺北舉行，確切日期、場館及場測時段另行公告。]]</li>
+            <li>[[Ranked by real-robot results in each track and the tie-breakers below. Prize allocation will be announced.::依各賽道的實機成績及下列同分比較順序排名。獎項與獎品分配另行公告。]]</li>
+          </ul>
         </div>
       </div>
     </div>
@@ -114,7 +129,7 @@
       <div class="grid g3">
         <div class="card reveal"><div class="num">01</div><h3>[[Task suite::任務組]]</h3><p>[[Cable routing, thermal pad pick-and-place and a long-horizon service cycle.::線纜佈線、導熱墊取放與長程服務流程。]]</p></div>
         <div class="card reveal"><div class="num">02</div><h3>[[Metrics::評測指標]]</h3><p>[[A primary metric and a tie-breaker per track (see Tasks below).::每個賽道有主要指標與同分比較（見下方賽道任務）。]]</p>
-          <p style="margin:10px 0 0"><span class="tag amber">[[TBA::即將公布]]</span> [[Process and safety metrics, if any, will be published in the rulebook.::若有過程與安全指標，將於規則手冊公布。]]</p></div>
+          <p style="margin:10px 0 0">[[Full details, including process and safety rules, are in the <a href="https://docs.google.com/document/d/1Wn2YVd7OvsSte6D-39lu3xDf3WS5N4zPgAt8QsNSDls/edit" target="_blank" rel="noopener">rulebook ↗</a>.::完整細節（含過程與安全規定）以<a href="https://docs.google.com/document/d/1Wn2YVd7OvsSte6D-39lu3xDf3WS5N4zPgAt8QsNSDls/edit" target="_blank" rel="noopener">規則手冊 ↗</a>為準。]]</p></div>
         <div class="card reveal"><div class="num">03</div><h3>[[Sim-to-real protocol::模擬到實機流程]]</h3><p>[[Same tasks and scoring rules in Isaac Sim and on the real robot.::Isaac Sim 與實機使用相同任務與計分規則。]]</p></div>
         <div class="card reveal"><div class="num">04</div><h3>[[Low-cost open hardware::低成本開源硬體]]</h3><p>[[Two SO-ARM101 arms on a TurtleBot 4.::TurtleBot 4 搭載兩支 SO-ARM101。]]</p></div>
         <div class="card reveal"><div class="num">05</div><h3>[[Leaderboard::排行榜]]</h3><p>[[Simulation and real-world results on a leaderboard.::模擬與實機成績都會列在排行榜上。]]</p></div>
@@ -133,7 +148,7 @@
 
       <div class="task reveal" id="track1">
         <div>
-          <span class="tag">Track 1</span><span class="tag green">[[Deformable Object Manipulation::可變形物體操作]]</span>
+          <span class="tag">Track 1</span><span class="tag green">[[Deformable Object Manipulation::可變形物件操作]]</span>
           <h3>[[Cable Routing::線纜佈線]]</h3>
           <p class="lead">[[Industrial scenario: path recognition → cable grasping → routing → fixation, on a 20 cm × 20 cm board.::工業情境：路徑辨識 → 線纜抓取 → 佈線 → 固定，於 20 cm × 20 cm 的板上進行。]]</p>
           <div class="track-summary"><div><small>[[Time limit::時間限制]]</small><b>[[60 min / attempt::每次 60 分鐘]]</b></div><div><small>[[Mode::模式]]</small><b>[[Full autonomy only::僅限全自主]]</b></div><div><small>[[Primary metric::主要指標]]</small><b>[[Completion rate::完成率]]</b></div><div><small>[[Tie-breaker::同分比較]]</small><b>[[Completion time::完成時間]]</b></div></div>
@@ -165,7 +180,7 @@
             </div>
             <p>[[A board with 10 fixtures. Fixtures 1–6 are routed correctly, #7 is missed, and 8–10 are routed correctly afterwards.::假設板上有 10 個夾具：第 1–6 個正確，第 7 個錯誤，之後第 8–10 個雖然正確。]]</p>
             <p><b>Prefix = 6 → [[completion rate::完成率]] = 6 ÷ 10 = 60%</b>[[. Fixtures 8–10 do not count.::，第 8–10 個不計分。]]</p>
-            <p class="ex-note">[[Illustrative example only. Official details will be in the rulebook.::僅為示意範例，正式細節以規則手冊為準。]]</p>
+            <p class="ex-note">[[Illustrative example only. The <a href="https://docs.google.com/document/d/1Wn2YVd7OvsSte6D-39lu3xDf3WS5N4zPgAt8QsNSDls/edit" target="_blank" rel="noopener">rulebook</a> is authoritative.::僅為示意範例，正式細節以<a href="https://docs.google.com/document/d/1Wn2YVd7OvsSte6D-39lu3xDf3WS5N4zPgAt8QsNSDls/edit" target="_blank" rel="noopener">規則手冊</a>為準。]]</p>
           </div>
         </div>
         <div>
@@ -180,7 +195,7 @@
 
       <div class="task reveal" id="track2">
         <div>
-          <span class="tag">Track 2</span><span class="tag green">[[Precision Placement::精密放置]]</span>
+          <span class="tag">Track 2</span><span class="tag green">[[High-Precision Placement::高精度放置]]</span>
           <h3>[[Thermal Pad Pick-and-Place::導熱墊取放]]</h3>
           <p class="lead">[[Industrial electronics manufacturing: Thermal Interface Material (TIM) assembly benchmark.::工業電子製造情境：導熱介面材料（TIM）組裝 Benchmark。]]</p>
           <div class="track-summary"><div><small>[[Targets::目標]]</small><b>[[3 memory modules (random)::3 條記憶體模組（隨機）]]</b></div><div><small>[[Mode::模式]]</small><b>[[Full autonomy only::僅限全自主]]</b></div><div><small>[[Primary metric::主要指標]]</small><b>P × O × IoU</b></div><div><small>[[Then::其次]]</small><b>[[Raw IoU → time::原始 IoU → 時間]]</b></div></div>
@@ -212,7 +227,7 @@
               </table>
             </div>
             <p style="margin-top:10px">[[If two teams tie on P × O × IoU, raw IoU decides, then completion time.::若兩隊 P × O × IoU 同分，先比原始 IoU，再比完成時間。]]</p>
-            <p class="ex-note">[[Illustrative example only. Official details will be in the rulebook.::僅為示意範例，正式細節以規則手冊為準。]]</p>
+            <p class="ex-note">[[Illustrative example only. The <a href="https://docs.google.com/document/d/1Wn2YVd7OvsSte6D-39lu3xDf3WS5N4zPgAt8QsNSDls/edit" target="_blank" rel="noopener">rulebook</a> is authoritative.::僅為示意範例，正式細節以<a href="https://docs.google.com/document/d/1Wn2YVd7OvsSte6D-39lu3xDf3WS5N4zPgAt8QsNSDls/edit" target="_blank" rel="noopener">規則手冊</a>為準。]]</p>
           </div>
         </div>
         <div>
@@ -257,7 +272,7 @@
                 </table>
               </div>
               <p style="margin-top:10px">[[Teams are compared first by the highest completed stage, then by total score, then by completion time.::排名時先比完成的最高階段，再比總分，最後比完成時間。]]</p>
-              <p class="ex-note">[[Illustrative example only. Official details will be in the rulebook.::僅為示意範例，正式細節以規則手冊為準。]]</p>
+              <p class="ex-note">[[Illustrative example only. The <a href="https://docs.google.com/document/d/1Wn2YVd7OvsSte6D-39lu3xDf3WS5N4zPgAt8QsNSDls/edit" target="_blank" rel="noopener">rulebook</a> is authoritative.::僅為示意範例，正式細節以<a href="https://docs.google.com/document/d/1Wn2YVd7OvsSte6D-39lu3xDf3WS5N4zPgAt8QsNSDls/edit" target="_blank" rel="noopener">規則手冊</a>為準。]]</p>
             </div>
           </div>
           <figure class="fig"><img src="{{root}}img/arena-overview.jpg" alt="[[Service arena overview::服務場地全景]]" loading="lazy" /><figcaption>[[Kitchen, Dining and Garbage Collection areas::廚房區、用餐區與垃圾回收區]]</figcaption></figure>
@@ -353,14 +368,12 @@
   <section class="alt" id="sites">
     <div class="container">
       <div class="section-head reveal">
-        <div class="kicker">[[On-site validation::現地驗證]]</div>
-        <h2>[[Validation sites::驗證站]]</h2>
-        <p>[[Site details (venues, operations leads, opening hours) will be announced.::各站的場地、負責人與開放時間將另行公布。]]</p>
+        <div class="kicker">[[Venues::場地]]</div>
+        <h2>[[Real-robot testing and final venues::實機測試與決賽場地]]</h2>
       </div>
-      <div class="grid g3">
-        <div class="card reveal"><div class="icon">{{icon:pin}}</div><h3>[[Taipei / Taoyuan::台北／桃園]]</h3><p><span class="tag amber">[[Venue TBA::場地待公布]]</span></p></div>
-        <div class="card reveal"><div class="icon">{{icon:pin}}</div><h3>[[Hsinchu::新竹]]</h3><p><span class="tag amber">[[TBC::待確認]]</span></p></div>
-        <div class="card reveal"><div class="icon">{{icon:pin}}</div><h3>[[Tainan / Kaohsiung::台南／高雄]]</h3><p><span class="tag amber">[[Venue TBA::場地待公布]]</span></p></div>
+      <div class="grid g2">
+        <div class="card reveal"><div class="icon">{{icon:pin}}</div><h3>[[Real-robot testing::實機測試]]</h3><p>[[The 15 advancing teams develop and test on the real robot at designated venues from Mar 19 to May 15, 2027.::晉級的 15 支隊伍於 2027/3/19 – 5/15 在指定場地進行實機開發與測試。]]</p><p><span class="tag amber">[[Venues TBA::場地另行公告]]</span></p></div>
+        <div class="card reveal"><div class="icon">{{icon:trophy}}</div><h3>[[Final · Taipei::決賽 · 台北]]</h3><p>[[Late May 2027. Exact date, venue and test slots will be announced.::2027 年 5 月底。確切日期、場館及場測時段另行公告。]]</p><p><span class="tag amber">[[Date &amp; venue TBA::日期與場館另行公告]]</span></p></div>
       </div>
     </div>
   </section>
@@ -376,7 +389,7 @@
         <div class="card"><div class="icon">{{icon:book}}</div><h3>[[Learning::學習]]</h3><ul><li>[[DLI workshops and self-paced training::DLI 工作坊與自學課程]]</li><li>GitHub</li><li>[[Docs::文件]]</li></ul></div>
         <div class="card"><div class="icon">{{icon:monitor}}</div><h3>[[Simulation::模擬]]</h3><ul><li>[[Tasks: Cable Routing, Thermal Pad Pick-and-Place, Service Robot Challenge::任務：線纜佈線、導熱墊取放、服務機器人挑戰]]</li><li>[[Engine: Isaac Sim::引擎：Isaac Sim]]</li></ul></div>
         <div class="card"><div class="icon">{{icon:cpu}}</div><h3>[[Computing resources::算力資源]]</h3><ul><li>RTX 5080</li><li>RTX / DGX Spark</li><li>[[DLI for learning::DLI 學習]]</li><li>Brev</li><li>[[Jetson AGX Orin (TBC)::Jetson AGX Orin（待確認）]]</li></ul></div>
-        <div class="card"><div class="icon">{{icon:pin}}</div><h3>[[On-site validation::現地驗證]]</h3><ul><li>[[Taipei / Taoyuan::台北／桃園]]</li><li>[[Tainan / Kaohsiung::台南／高雄]]</li><li>[[Hsinchu (TBC)::新竹（待確認）]]</li></ul></div>
+        <div class="card"><div class="icon">{{icon:pin}}</div><h3>[[Real-robot validation::實機驗證]]</h3><ul><li>[[Top 15 teams::前 15 隊]]</li><li>[[Designated venues::指定場地]]</li><li>[[Final in Taipei::台北決賽]]</li></ul></div>
         <div class="card"><div class="icon">{{icon:trophy}}</div><h3>[[Finals &amp; results::決賽與結果]]</h3><ul><li>[[Leaderboard::排行榜]]</li><li>[[Real finals::實機決賽]]</li><li>[[Workshop::工作坊]]</li><li>[[Awards::頒獎]]</li><li>[[Benchmark report::Benchmark 報告]]</li></ul></div>
       </div>
     </div>
@@ -386,54 +399,89 @@
   <section id="participation">
     <div class="container">
       <div class="section-head reveal">
-        <div class="kicker">[[Call for participation::參賽辦法]]</div>
-        <h2>[[Who can join and how::誰可以參加、如何參加]]</h2>
+        <div class="kicker">[[Eligibility::參賽資格]]</div>
+        <h2>[[Who can join::誰可以參加]]</h2>
+        <p>[[Open to university students in Taiwan of any background.::參賽者不限定背景。]]</p>
       </div>
       <div class="grid g2" style="margin-bottom:20px">
         <div class="card reveal">
-          <h3>[[Stage I · Simulation::Stage I · 模擬賽]]</h3>
+          <div class="icon">{{icon:users}}</div>
+          <h3>[[Team requirements::組隊規定]]</h3>
           <ul>
-            <li>[[Open to university and industry learners::開放大學與產業學習者參加]]</li>
-            <li>[[Application deadline: <b>Dec 21, 2026</b>::報名截止：<b>2026/12/21</b>]]</li>
-            <li>[[NVIDIA learning materials and Brev credits for all teams::所有隊伍皆可取得 NVIDIA 學習教材與 Brev 額度]]</li>
-            <li>[[Simulation pre-selection: <b>Feb 25 – Mar 25, 2027</b>::模擬初選：<b>2027/02/25 – 03/25</b>]]</li>
+            <li>[[At least 2 currently enrolled university students per team, supervised by a university advisor or a PhD holder in a related field.::每隊須有至少兩位在校大專校院學生，並由一位大專學校指導老師或具博士學位之相關領域人士指導。]]</li>
+            <li>[[Up to 6 members per team (advisor not included).::每隊人數上限六人（不包含指導老師）。]]</li>
+            <li>[[Cross-school teams are allowed. No entry fee.::可以跨校組隊，無報名費。]]</li>
+            <li>[[Teams must complete the designated basic courses.::隊伍須完成指定的基礎課程。]]</li>
           </ul>
         </div>
         <div class="card reveal">
-          <h3>[[Stage II · Selected teams::Stage II · 入選隊伍]]</h3>
+          <div class="icon">{{icon:check}}</div>
+          <h3>[[Good to know::其他說明]]</h3>
           <ul>
-            <li>[[About 10 teams selected from simulation results::依模擬成績選出約 10 隊]]</li>
-            <li>[[DGX Spark or RTX machine lent; limited SO-101 arms provided::出借 DGX Spark 或 RTX 機器；提供數量有限的 SO-101 機械臂]]</li>
-            <li>[[Offline preliminary rounds at validation sites::於各驗證站進行線下預賽]]</li>
-            <li>[[Real-robot final at <b>GTC Taipei, mid-May 2027</b>::實機決賽於 <b>2027 年 5 月中 GTC Taipei</b>]]</li>
+            <li>[[No robot needed to register or compete.::報名及競賽過程無須自備實體機器人。]]</li>
+            <li>[[A team may enter several tracks.::每隊可參加多個賽道。]]</li>
+            <li>[[Full autonomy only in every track: no teleoperation.::所有賽道皆僅限全自主運作，不可人工遙控操作。]]</li>
+            <li>[[The organizers reserve the final right to review and accept registrations.::主辦單位保有報名資格審核及接受與否之最終決定權。]]</li>
           </ul>
         </div>
       </div>
-      <div class="placeholder reveal">
-        <span class="status-pill">[[To be announced::即將公布]]</span>
-        <h3>[[Eligibility details::參賽資格細節]]</h3>
-        <p>[[Team size, entry fee, team naming rules and how many tracks a team may enter will be published in the rulebook.::每隊人數、報名費、隊名規則，以及一隊可報名幾個賽道，將於規則手冊公布。]]</p>
+      <div class="btn-row reveal">
+        <a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSem-YT2w8azXeOMeV2HodeXUucm6FGNrucRZqqLgX75U6WFmA/viewform" target="_blank" rel="noopener">[[Registration form ↗::前往報名表 ↗]]</a>
+        <a class="btn btn-outline" href="https://docs.google.com/document/d/1Wn2YVd7OvsSte6D-39lu3xDf3WS5N4zPgAt8QsNSDls/edit" target="_blank" rel="noopener">[[Rulebook ↗::規則手冊 ↗]]</a>
       </div>
     </div>
   </section>
 
+  <!-- COURSES -->
+  <section class="alt" id="courses">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="kicker">[[Course requirement::指定課程完課門檻]]</div>
+        <h2>[[Six designated NVIDIA DLI courses::六門指定 NVIDIA DLI 課程]]</h2>
+        <p>[[Six designated NVIDIA DLI self-paced and instructor-led courses, to be completed by Feb 28, 2027.::共六門指定的 NVIDIA DLI 自學課程及實體課程，須於 2027/2/28 前完課。]]</p>
+      </div>
+      <div class="grid g2" style="margin-bottom:20px">
+        <div class="card reveal">
+          <h3>[[Teams of fewer than 5::未滿五人的隊伍]]</h3>
+          <ul>
+            <li>[[At least 2 members complete each course::每門至少兩位成員完課]]</li>
+            <li>[[1 member earns the OpenUSD Foundations certification (NCA-OFW)::一位學員取得 OpenUSD Foundations 認證（NCA-OFW）]]</li>
+          </ul>
+        </div>
+        <div class="card reveal">
+          <h3>[[Teams of 5 or more::五人（含）以上的隊伍]]</h3>
+          <ul>
+            <li>[[At least 3 members complete each course::每門至少三位成員完課]]</li>
+            <li>[[2 members earn the OpenUSD Foundations certification (NCA-OFW)::二位學員取得 OpenUSD Foundations 認證（NCA-OFW）]]</li>
+          </ul>
+        </div>
+      </div>
+      <p class="reveal" style="color:var(--text-mid)">[[Teams that complete the courses get sponsored GPU compute. Registered teams get a promo code to take paid online courses for free and priority for in-person technical workshops. In-person sessions follow the class announcements; how to apply for compute and the available quota will be announced. See <a href="resources.html">Learning &amp; Compute</a>.::完成課程團隊可以取得活動贊助 GPU 算力。報名隊伍將取得優惠碼，可免費修習付費線上課程及優先參加實體技術實作工作坊。實體講師授課場次依開班公告辦理；比賽贊助算力的申請方式與可用額度另行公告。詳見<a href="resources.html">學習與算力</a>。]]</p>
+    </div>
+  </section>
+
   <!-- TIMELINE -->
-  <section class="alt" id="timeline">
+  <section id="timeline">
     <div class="container">
       <div class="section-head reveal">
         <div class="kicker">[[Timeline::時程]]</div>
-        <h2>[[Competition timeline::競賽時程]]</h2>
+        <h2>[[Important dates::重要時程]]</h2>
+        <p>[[All dates are Taiwan time (UTC+8) and may change; changes will be announced on this website.::所有日期皆為台灣時間（UTC+8），並可能調整；異動將公告於本網站。]]</p>
       </div>
       <div class="table-wrap reveal">
         <table>
-          <thead><tr><th>[[Event::項目]]</th><th>[[Date::日期]]</th></tr></thead>
+          <thead><tr><th>[[Date::日期]]</th><th>[[Milestone::里程碑]]</th></tr></thead>
           <tbody>
-            <tr><td>[[Official announcement::正式公告]]</td><td>[[Nov 20, 2026::2026/11/20]]</td></tr>
-            <tr><td>[[Application deadline::報名截止]]</td><td>[[Dec 21, 2026::2026/12/21]]</td></tr>
-            <tr><td>[[Stage I simulation (compute Phase I/II)::Stage I 模擬賽（算力 Phase I/II）]]</td><td>[[Dec 2026 – Mar 2027::2026/12 – 2027/03]]</td></tr>
-            <tr><td>[[Simulation pre-selection::模擬初選]]</td><td>[[Feb 25 – Mar 25, 2027::2027/02/25 – 03/25]]</td></tr>
-            <tr><td>[[Stage II selected teams (compute Phase III)::Stage II 入選隊伍（算力 Phase III）]]</td><td>[[Mar – May 2027::2027/03 – 05]]</td></tr>
-            <tr><td>[[Real-robot final @ GTC Taipei::實機決賽 @ GTC Taipei]]</td><td>[[Mid-May 2027::2027 年 5 月中]]</td></tr>
+            <tr><td>2026/12/1</td><td>[[Announcement, registration opens::競賽公告，開放報名]]</td></tr>
+            <tr><td>2026/12/31</td><td>[[Registration deadline::報名截止]]</td></tr>
+            <tr><td>2027/2/28</td><td>[[Designated course deadline::指定課程完課期限]]</td></tr>
+            <tr><td>2027/3/13</td><td>[[Isaac Lab simulation submission deadline and OpenUSD certification deadline::Isaac Lab 模擬賽交件截止及通過 OpenUSD 認證期限]]</td></tr>
+            <tr><td>2027/3/19</td><td>[[Top 9 finalist teams announced::公布前 9 強決賽隊伍]]</td></tr>
+            <tr><td>2027/4/7</td><td>[[Repechage &amp; wildcard submission deadline::敗部復活暨外卡賽交件截止]]</td></tr>
+            <tr><td>2027/4/14</td><td>[[6 teams from repechage &amp; wildcard announced::公布敗部復活暨外卡賽晉級的 6 支隊伍]]</td></tr>
+            <tr><td>2027/3/19 – 5/15</td><td>[[Top-15 real-robot development and testing::15 強團隊實機開發與測試]]</td></tr>
+            <tr><td>2027/5/18</td><td>[[Final submission deadline::最終交件截止]]</td></tr>
+            <tr><td>[[Late May 2027 (TBA)::2027 年 5 月底（擇日）]]</td><td>[[Real-robot final (Taipei)::實機決賽（台北）]]</td></tr>
           </tbody>
         </table>
       </div>
@@ -441,7 +489,7 @@
   </section>
 
   <!-- CODE -->
-  <section id="code">
+  <section class="alt" id="code">
     <div class="container">
       <div class="section-head reveal">
         <div class="kicker">[[Get the code::取得程式碼]]</div>
@@ -457,7 +505,7 @@
   </section>
 
   <!-- SUBMISSION -->
-  <section class="alt" id="submission" style="padding-top:0">
+  <section id="submission" style="padding-top:0">
     <div class="container" style="padding-top:80px">
       <div class="section-head reveal">
         <div class="kicker">[[Submission::提交方式]]</div>
@@ -467,7 +515,7 @@
         <div class="icon">{{icon:send}}</div>
         <span class="status-pill">[[To be announced::即將公布]]</span>
         <h3>[[Submission format &amp; rules::提交格式與規則]]</h3>
-        <p>[[The submission format, packaging requirements and rules for the simulation pre-selection will be published before Feb 25, 2027.::模擬初選的提交格式、封裝要求與規則，將於 2027/02/25 前公布。]]</p>
+        <p>[[The submission method, file format and number of resubmissions will be announced. Simulation submissions are due Mar 13, 2027; final real-robot policies are due May 18, 2027.::提交方式、檔案格式與重交次數另行公告。模擬賽交件截止為 2027/3/13，實機最終版控制策略交件截止為 2027/5/18。]]</p>
       </div>
     </div>
   </section>
@@ -476,23 +524,39 @@
   <section id="awards">
     <div class="container">
       <div class="section-head reveal">
-        <div class="kicker">[[Awards &amp; prizes::獎項]]</div>
-        <h2>[[Final prizes for the top 3 teams::決賽前三名獲獎]]</h2>
+        <div class="kicker">[[Prizes::競賽獎品]]</div>
+        <h2>[[What you can win::獎品內容]]</h2>
       </div>
       <div class="grid g3" style="margin-bottom:20px">
-        <div class="card reveal" style="text-align:center"><div class="icon" style="margin-inline:auto">{{icon:trophy}}</div><h3>[[1st place::第一名]]</h3><p><span class="tag amber">[[TBA::即將公布]]</span></p></div>
-        <div class="card reveal" style="text-align:center"><div class="icon" style="margin-inline:auto">{{icon:trophy}}</div><h3>[[2nd place::第二名]]</h3><p><span class="tag amber">[[TBA::即將公布]]</span></p></div>
-        <div class="card reveal" style="text-align:center"><div class="icon" style="margin-inline:auto">{{icon:trophy}}</div><h3>[[3rd place::第三名]]</h3><p><span class="tag amber">[[TBA::即將公布]]</span></p></div>
+        <div class="card reveal" style="text-align:center"><div class="icon" style="margin-inline:auto">{{icon:trophy}}</div><h3>[[Cash prizes::現金獎金]]</h3></div>
+        <div class="card reveal" style="text-align:center"><div class="icon" style="margin-inline:auto">{{icon:monitor}}</div><h3>[[RTX Spark laptop::RTX Spark 筆電]]</h3><p>[[Worth NT$150,000+::價值 15 萬元以上]]</p></div>
+        <div class="card reveal" style="text-align:center"><div class="icon" style="margin-inline:auto">{{icon:cpu}}</div><h3>[[GeForce RTX graphics cards::GeForce RTX 顯示卡]]</h3></div>
       </div>
-      <p class="reveal" style="color:var(--text-mid)">[[Prize details, and whether there are special awards, will be announced with the sponsors.::獎金細節與是否設有特別獎，將與贊助商確認後公布。]] <a href="results.html">[[Final results →::決賽結果 →]]</a></p>
+      <p class="reveal" style="color:var(--text-mid)">[[Awards and prize allocation will be announced on this website.::獎項與獎品分配將另行公告於本網站。]] <a href="results.html">[[Final results →::決賽結果 →]]</a></p>
     </div>
   </section>
 
-  <section style="padding-top:0">
+  <!-- RULES -->
+  <section class="alt" id="rules">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="kicker">[[General rules::一般規定]]</div>
+        <h2>[[General rules::一般規定]]</h2>
+      </div>
+      <div class="grid g2">
+        <div class="card reveal"><h3>[[Independent judging::獨立評審]]</h3><p>[[Rules and scoring criteria are decided independently by the organizing committee and are not influenced by sponsors.::競賽規則與記分標準由組織委員會獨立決定，不受贊助單位影響。]]</p></div>
+        <div class="card reveal"><h3>[[Official results::正式成績]]</h3><p>[[Only results from evaluations run by the organizers count.::僅採計主辦單位執行評測所得的成績。]]</p></div>
+        <div class="card reveal"><h3>[[Rulebook::規則手冊]]</h3><p>[[Full details, including process and safety rules, are in the official <a href="https://docs.google.com/document/d/1Wn2YVd7OvsSte6D-39lu3xDf3WS5N4zPgAt8QsNSDls/edit" target="_blank" rel="noopener">rulebook ↗</a>. If this page and the rulebook differ, the rulebook prevails.::完整細節（含過程與安全規定）以正式<a href="https://docs.google.com/document/d/1Wn2YVd7OvsSte6D-39lu3xDf3WS5N4zPgAt8QsNSDls/edit" target="_blank" rel="noopener">規則手冊 ↗</a>為準；本頁與規則手冊不一致時，以規則手冊為準。]]</p></div>
+        <div class="card reveal"><h3>[[Changes::異動]]</h3><p>[[The organizers may adjust the schedule and rules and will notify registered teams.::主辦單位得調整時程與規則，並通知已報名隊伍。]]</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" style="padding-top:0">
     <div class="container">
       <div class="cta reveal">
         <h2>[[New to robot learning?::第一次接觸機器人學習？]]</h2>
-        <p>[[Start with the NVIDIA DLI courses and the compute resources provided to every team.::從 NVIDIA DLI 課程與每隊都有的算力資源開始。]]</p>
+        <p>[[Start with the designated NVIDIA DLI courses. Teams that complete them get sponsored GPU compute.::從指定的 NVIDIA DLI 課程開始，完課隊伍即可取得活動贊助 GPU 算力。]]</p>
         <div class="btn-row"><a class="btn btn-primary" href="resources.html">[[Learning &amp; Compute →::學習與算力 →]]</a><a class="btn btn-ghost" href="workshop.html">[[Looking for the Workshop?::工作坊資訊]]</a></div>
       </div>
     </div>

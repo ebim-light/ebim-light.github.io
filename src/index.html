@@ -4,13 +4,13 @@
     <div class="container">
       <span class="eyebrow">[[Dual SO-101 · Embodied Bimanual Manipulation::雙 SO-101 · 具身雙臂操作]]</span>
       <h1>[[EBiM-Lite 2026: <span class="grad">Low-Cost Bimanual Robots, Real-World Tasks</span>::<span class="kw">EBiM-Lite 2026：</span><span class="grad kw">低成本雙臂機器人，</span><span class="grad kw">挑戰真實任務</span>]]</h1>
-      <p class="subtitle">[[A competition that takes university teams from Isaac Sim to a real mobile bimanual robot.
-        Train in simulation, validate on real robots across Taiwan, and compete in the real-robot final at GTC Taipei.::一場帶領大學團隊從 Isaac Sim 走向真實移動式雙臂機器人的競賽。
-        在模擬中訓練，在全台驗證站實測，最後到 GTC Taipei 參加實機決賽。]]</p>
+      <p class="subtitle">[[A robot competition for university students in Taiwan. Teams train a mobile bimanual robot to complete tasks on its own:
+        first in simulation, then on a real robot. The top 15 teams get a real robot and compete in the final in Taipei in late May 2027.::為台灣大專院校學生舉辦的機器人競賽。參賽隊伍要訓練一台雙臂移動機器人自主完成操作任務：
+        先在模擬環境中進行，再到實體機器人上驗證。表現最佳的 15 支隊伍將取得實體機器人，並於 2027 年 5 月底在台北參加實機決賽。]]</p>
       <div class="hero-meta">
-        <span>[[Registration open::報名開放中]]</span>
-        <span>[[Application deadline Dec 21, 2026::2026/12/21 報名截止]]</span>
-        <span>[[Real-robot final · Mid-May 2027 · GTC Taipei::實機決賽 · 2027 年 5 月中 · GTC Taipei]]</span>
+        <span>[[Registration opens Dec 1, 2026::2026/12/1 開放報名]]</span>
+        <span>[[Registration deadline Dec 31, 2026::2026/12/31 報名截止]]</span>
+        <span>[[Real-robot final · Late May 2027 · Taipei::實機決賽 · 2027 年 5 月底 · 台北]]</span>
       </div>
       <div class="btn-row">
         <a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSem-YT2w8azXeOMeV2HodeXUucm6FGNrucRZqqLgX75U6WFmA/viewform" target="_blank" rel="noopener">[[Register now →::立即報名 →]]</a>
@@ -28,7 +28,7 @@
           <h2>{{icon:send}} [[Latest news::最新消息]]</h2>
         </div>
         <ul class="news-list">
-          <li><time datetime="2026-11-30">2026/11/30</time><span class="news-tag">[[Registration::報名]]</span><span>[[Registration is open. <a href="https://docs.google.com/forms/d/e/1FAIpQLSem-YT2w8azXeOMeV2HodeXUucm6FGNrucRZqqLgX75U6WFmA/viewform" target="_blank" rel="noopener">Fill in the form ↗</a> by Dec 21, 2026.::報名開放中，請於 2026/12/21 前<a href="https://docs.google.com/forms/d/e/1FAIpQLSem-YT2w8azXeOMeV2HodeXUucm6FGNrucRZqqLgX75U6WFmA/viewform" target="_blank" rel="noopener">填寫報名表 ↗</a>。]]</span></li>
+          <li><time datetime="2026-11-30">2026/11/30</time><span class="news-tag">[[Rules::簡章]]</span><span>[[Competition rules published: eligibility, schedule, course requirements, tracks and prizes. Registration opens Dec 1 and closes Dec 31, 2026. <a href="competition.html#participation">Read the rules</a> · <a href="https://docs.google.com/forms/d/e/1FAIpQLSem-YT2w8azXeOMeV2HodeXUucm6FGNrucRZqqLgX75U6WFmA/viewform" target="_blank" rel="noopener">Registration form ↗</a>::競賽簡章公布：參賽資格、賽程、指定課程、賽道與獎品。2026/12/1 開放報名，12/31 截止。<a href="competition.html#participation">查看簡章</a> · <a href="https://docs.google.com/forms/d/e/1FAIpQLSem-YT2w8azXeOMeV2HodeXUucm6FGNrucRZqqLgX75U6WFmA/viewform" target="_blank" rel="noopener">報名表 ↗</a>]]</span></li>
           <li><time datetime="2026-11-13">2026/11/13</time><span class="news-tag">[[Website::網站]]</span><span>[[The EBiM-Lite 2026 website is online. Full details will be released with the official announcement on Nov 20, 2026.::EBiM-Lite 2026 競賽網站上線。完整競賽資訊將於 2026/11/20 正式公告。]]</span></li>
           <li class="news-more"><span>[[More announcements will be posted here.::後續公告將陸續發布於此。]]</span></li>
         </ul>
@@ -41,43 +41,45 @@
     <div class="container">
       <div class="section-head reveal">
         <div class="kicker">[[Overview::競賽概覽]]</div>
-        <h2>[[Two stages, with more resources at each stage::兩個階段，資源逐階加碼]]</h2>
-        <p>[[All teams start in simulation. Selected teams get hardware and compute to take their policies onto a real dual-arm robot.
-          NVIDIA is the technical sponsor, supplying compute, learning content and arms.::所有隊伍都從模擬開始，入選隊伍會拿到硬體與算力，把策略部署到真實的雙臂機器人上。
-          NVIDIA 為技術贊助，提供算力、學習內容與機械臂。]]</p>
+        <h2>[[Three stages, from courses to the real-robot final::三個階段，從課程到實機決賽]]</h2>
+        <p>[[Teams first complete the designated courses, then compete in an online simulation pre-selection.
+          The 15 advancing teams deploy their control policies on a real robot with two SO-101 arms and a mobile base.
+          Only full autonomy counts: no teleoperation. Each of the three tracks is scored and ranked separately.::參賽隊伍先修習指定課程，再參加線上模擬初選。
+          晉級的 15 支隊伍將把控制策略部署到具備兩支 SO-101 機械手臂及移動底盤的機器人，在實體場地接受評測。
+          正式評測全程採 AI 操作，禁止人工遙控；三項賽道各自記分及排名。]]</p>
       </div>
       <div class="grid g3">
         <div class="card stage-card reveal">
           <div class="num">I</div>
-          <div class="stage-label">[[Stage I · Simulation::Stage I · 模擬賽]]</div>
-          <div class="when">[[Dec 2026 – Mar 2027 · All teams::2026/12 – 2027/03 · 所有隊伍]]</div>
+          <div class="stage-label">[[Stage 1 · Registration &amp; training::第一階段 · 報名與基礎培訓]]</div>
+          <div class="when">[[Dec 2026 – Feb 2027 · All teams::2026/12 – 2027/02 · 所有隊伍]]</div>
           <ul>
-            <li>[[NVIDIA robotics learning materials provided to all teams::所有隊伍都可取得 NVIDIA 機器人學習教材]]</li>
-            <li>[[Brev credits for learning and limited model training::Brev 額度，供學習與有限度的模型訓練]]</li>
-            <li>[[Deterministic simulation tasks in Isaac Sim / Isaac Lab::Isaac Sim / Isaac Lab 中的確定性模擬任務]]</li>
-            <li>[[Simulation pre-selection: Feb 25 – Mar 25, 2027::模擬初選：2027/02/25 – 03/25]]</li>
+            <li>[[Register by Dec 31, 2026::2026/12/31 前完成報名]]</li>
+            <li>[[Complete the designated NVIDIA DLI courses by Feb 28, 2027::2027/2/28 前完成指定的 NVIDIA DLI 課程]]</li>
+            <li>[[Free access to paid online courses with a promo code::以優惠碼免費修習付費線上課程]]</li>
+            <li>[[Teams that meet the course requirement get sponsored GPU compute::達到完課門檻即可取得活動贊助 GPU 算力]]</li>
           </ul>
         </div>
         <div class="card stage-card reveal">
           <div class="num">II</div>
-          <div class="stage-label">[[Stage II · Selected Teams::Stage II · 入選隊伍]]</div>
-          <div class="when">[[Mar – May 2027 · ~10 teams::2027/03 – 05 · 約 10 隊]]</div>
+          <div class="stage-label">[[Stage 2 · Online simulation pre-selection::第二階段 · 線上模擬初選]]</div>
+          <div class="when">[[Feb – Mar 2027::2027/02 – 03]]</div>
           <ul>
-            <li>[[DGX Spark or RTX machine lent to selected teams::出借 DGX Spark 或 RTX 機器給入選隊伍]]</li>
-            <li>[[Limited number of LeRobot SO-101 arms provided::提供數量有限的 LeRobot SO-101 機械臂]]</li>
-            <li>[[Offline preliminary rounds at on-site validation sites::於各區驗證站進行線下預賽]]</li>
-            <li>[[Additional GPU hours (L40 / A100 / H100)::額外 GPU 時數（L40 / A100 / H100）]]</li>
+            <li>[[Earn the OpenUSD Foundations certification (NCA-OFW)::取得 OpenUSD Foundations 認證（NCA-OFW）]]</li>
+            <li>[[Develop and test an autonomous policy in Isaac Lab; submit by Mar 13::在 Isaac Lab 開發並測試自主控制策略，3/13 前交件]]</li>
+            <li>[[Top 9 teams advance (announced Mar 19)::前 9 隊晉級（3/19 公布）]]</li>
+            <li>[[6 more teams through a repechage / wildcard round (Apr 14)::另有 6 隊經敗部復活暨外卡賽晉級（4/14 公布）]]</li>
           </ul>
         </div>
         <div class="card stage-card reveal">
-          <div class="num">★</div>
-          <div class="stage-label">[[Final · Real Robot::決賽 · 實機]]</div>
-          <div class="when">[[Mid-May 2027 · GTC Taipei::2027 年 5 月中 · GTC Taipei]]</div>
+          <div class="num">III</div>
+          <div class="stage-label">[[Stage 3 · Real-robot validation &amp; final::第三階段 · 實機驗證與決賽]]</div>
+          <div class="when">[[Mar – May 2027 · 15 teams::2027/03 – 05 · 15 隊]]</div>
           <ul>
-            <li>[[Full-autonomy evaluation in the real arena::在實體場地上進行全自主評測]]</li>
-            <li>[[Leaderboard and awards::排行榜與頒獎]]</li>
-            <li>[[Prizes for the top 3 teams::前三名隊伍獲獎]]</li>
-            <li>[[Workshop and benchmark report::工作坊與 Benchmark 報告]]</li>
+            <li>[[Test the bimanual robot at designated venues::在指定場地測試雙臂機器人]]</li>
+            <li>[[Final policy submission: May 18, 2027::最終版控制策略：2027/5/18 交件]]</li>
+            <li>[[Real-robot final in Taipei, late May 2027::2027 年 5 月底於台北舉行實機決賽]]</li>
+            <li>[[Prizes include cash, an RTX Spark laptop and GeForce RTX graphics cards::獎品包含現金、RTX Spark 筆電與 GeForce RTX 顯示卡]]</li>
           </ul>
         </div>
       </div>
@@ -95,10 +97,10 @@
         <div class="card reveal">
           <div class="icon">{{icon:trophy}}</div>
           <h3>[[The EBiM-Lite Competition::EBiM-Lite 競賽]]</h3>
-          <p>[[Form a team and take a policy from Isaac Sim to a real dual SO-101 robot.::組隊參賽，把策略從 Isaac Sim 帶到真實的雙 SO-101 機器人上。]]</p>
+          <p>[[Form a team of 2–6 students and take a policy from Isaac Sim to a real dual SO-101 robot. No entry fee.::2 至 6 位學生組隊參賽，把策略從 Isaac Sim 帶到真實的雙 SO-101 機器人上。免報名費。]]</p>
           <ul style="margin-bottom:20px">
             <li>[[3 tracks, ranked separately::3 個賽道，分開排名]]</li>
-            <li>[[Regional validation sites in Taiwan::台灣各區驗證站]]</li>
+            <li>[[Cross-school teams welcome::可跨校組隊]]</li>
             <li>[[Standardized low-cost hardware::標準化的低成本硬體]]</li>
             <li>[[Open leaderboard::公開排行榜]]</li>
           </ul>
@@ -107,7 +109,7 @@
         <div class="card reveal">
           <div class="icon">{{icon:mic}}</div>
           <h3>[[EBiM-Lite Workshop::EBiM-Lite 工作坊]]</h3>
-          <p>[[Join the workshop at GTC Taipei alongside the real-robot final.::參加與實機決賽同時在 GTC Taipei 舉辦的工作坊。]]</p>
+          <p>[[A workshop alongside the real-robot final in Taipei.::與台北實機決賽同時舉辦的工作坊。]]</p>
           <ul style="margin-bottom:20px">
             <li>[[Finals results and awards::決賽結果與頒獎]]</li>
             <li>[[Benchmark report::Benchmark 報告]]</li>
@@ -140,15 +142,15 @@
     <div class="container">
       <div class="section-head reveal">
         <div class="kicker">[[How it works::競賽流程]]</div>
-        <h2>[[Simulation → Cross-Site Validation → Real-World Evaluation::模擬 → 跨站驗證 → 實機評測]]</h2>
+        <h2>[[Courses → Simulation → Real Robot::課程 → 模擬 → 實機]]</h2>
         <p>[[The same three tracks and scoring rules apply from simulation to the real final.::從模擬到實機決賽，都使用同樣的三個賽道與計分規則。]]</p>
       </div>
       <div class="flow reveal">
-        <div class="flow-step"><div class="icon">{{icon:monitor}}</div><b>[[Simulation::模擬賽]]</b><span>[[Compete virtually in Isaac Lab.::在 Isaac Lab 線上競賽。]]</span></div>
+        <div class="flow-step"><div class="icon">{{icon:book}}</div><b>[[Designated courses::指定課程]]</b><span>[[Six NVIDIA DLI courses, due Feb 28, 2027.::六門 NVIDIA DLI 課程，2027/2/28 前完課。]]</span></div>
         <div class="flow-arrow">→</div>
-        <div class="flow-step"><div class="icon">{{icon:pin}}</div><b>[[Cross-Site Validation::跨站驗證]]</b><span>[[Taipei/Taoyuan · Tainan/Kaohsiung · Hsinchu (TBC)::台北／桃園 · 台南／高雄 · 新竹（待確認）]]</span></div>
+        <div class="flow-step"><div class="icon">{{icon:monitor}}</div><b>[[Simulation pre-selection::模擬初選]]</b><span>[[Isaac Lab policy, submitted by Mar 13, 2027.::Isaac Lab 自主控制策略，2027/3/13 交件。]]</span></div>
         <div class="flow-arrow">→</div>
-        <div class="flow-step"><div class="icon">{{icon:trophy}}</div><b>[[Real-World Final::實機決賽]]</b><span>[[Live at GTC Taipei, followed by awards and the benchmark report.::於 GTC Taipei 現場進行，接著頒獎並發表 Benchmark 報告。]]</span></div>
+        <div class="flow-step"><div class="icon">{{icon:trophy}}</div><b>[[Real-robot final::實機決賽]]</b><span>[[15 teams, late May 2027 in Taipei.::15 支隊伍，2027 年 5 月底於台北。]]</span></div>
       </div>
     </div>
   </section>
@@ -164,21 +166,21 @@
       <div class="grid g3">
         <a class="card track-card reveal" href="competition.html#track1" style="color:inherit;text-decoration:none">
           <div class="track-img"><img src="{{root}}img/track1-cable-routing.jpg" alt="[[Dual SO-101 robot routing a cable through fixtures::雙 SO-101 機器人將線纜穿過夾具]]" loading="lazy" /></div>
-          <div class="track-no">[[Track 1 · Deformable Objects::Track 1 · 可變形物體]]</div>
+          <div class="track-no">[[Track 1 · Deformable Object Manipulation::Track 1 · 可變形物件操作]]</div>
           <h3>[[Cable Routing::線纜佈線]]</h3>
           <p>[[Route the cable through fixtures in the given configuration, sequence and direction.::依指定的夾具配置、順序與方向完成線纜佈線。]]</p>
           <div class="metric">[[Primary::主要指標]][[: ::：]]<code>[[Completion rate::完成率]]</code> · [[Tie-break: time::同分比：時間]]</div>
         </a>
         <a class="card track-card reveal" href="competition.html#track2" style="color:inherit;text-decoration:none">
           <div class="track-img"><img src="{{root}}img/track2-thermal-pad.jpg" alt="[[Robot placing a thermal pad on memory modules::機器人將導熱墊放到記憶體模組上]]" loading="lazy" /></div>
-          <div class="track-no">[[Track 2 · Precision Placement::Track 2 · 精密放置]]</div>
+          <div class="track-no">[[Track 2 · High-Precision Placement::Track 2 · 高精度放置]]</div>
           <h3>[[Thermal Pad Pick-and-Place::導熱墊取放]]</h3>
           <p>[[Pick a thermal pad and place it on a randomly assigned target with the correct orientation.::夾取導熱墊，以正確方向放到隨機指定的目標上。]]</p>
-          <div class="metric">[[Score::分數]][[: ::：]]<code>P × O × IoU</code> · [[Tie-break: time::同分比：時間]]</div>
+          <div class="metric">[[Score::分數]][[: ::：]]<code>P × O × IoU</code> · [[Tie-break: raw IoU, then time::同分比：原始 IoU → 時間]]</div>
         </a>
         <a class="card track-card reveal" href="competition.html#track3" style="color:inherit;text-decoration:none">
           <div class="track-img"><img src="{{root}}img/track3-service.jpg" alt="[[Robot setting a table with cup and bowl of coffee beans::機器人以杯子與咖啡豆碗布置餐桌]]" loading="lazy" /></div>
-          <div class="track-no">[[Track 3 · Long-Horizon::Track 3 · 長程任務]]</div>
+          <div class="track-no">[[Track 3 · Long-Horizon Embodied Manipulation::Track 3 · 長程具身操作]]</div>
           <h3>[[Service Robot Challenge::服務機器人挑戰]]</h3>
           <p>[[Full service cycle: table setup → bean recovery → cleanup.::完整服務流程：布置餐桌 → 回收咖啡豆 → 清理。]]</p>
           <div class="metric">[[Score::分數]][[: ::：]]<code>[[max 10 pts::滿分 10 分]]</code> · [[Stage → score → time::階段 → 分數 → 時間]]</div>
@@ -218,15 +220,19 @@
       <div class="section-head reveal">
         <div class="kicker">[[Schedule::時程]]</div>
         <h2>[[Important dates::重要日期]]</h2>
-        <p>[[Dates may be adjusted. Check this page for updates.::日期可能調整，請以本頁最新公告為準。]]</p>
+        <p>[[All dates are Taiwan time (UTC+8) and may change; changes will be announced on this website.::所有日期皆為台灣時間（UTC+8），並可能調整；異動將公告於本網站。]]</p>
       </div>
       <ul class="timeline reveal">
-        <li class="highlight"><div class="date">[[Nov 20, 2026::2026/11/20]]</div><div class="what"><b>[[Official announcement::正式公告]]</b><span>[[Competition details and registration information released.::公布競賽細節與報名資訊。]]</span></div></li>
-        <li><div class="date">[[Dec 21, 2026::2026/12/21]]</div><div class="what"><b>[[Application deadline::報名截止]]</b><span>[[Team applications close.::隊伍報名結束。]]</span></div></li>
-        <li><div class="date">[[Dec 2026 – Mar 2027::2026/12 – 2027/03]]</div><div class="what"><b>[[Stage I · Simulation::Stage I · 模擬賽]]</b><span>[[DLI courses, Brev credits, GPU hours and Isaac Lab tasks.::DLI 課程、Brev 額度、GPU 時數與 Isaac Lab 任務。]]</span></div></li>
-        <li><div class="date">[[Feb 25 – Mar 25, 2027::2027/02/25 – 03/25]]</div><div class="what"><b>[[Simulation pre-selection::模擬初選]]</b><span>[[Submissions are evaluated on deterministic simulation tasks.::以確定性模擬任務評測各隊提交成果。]]</span></div></li>
-        <li><div class="date">[[Mar – May 2027::2027/03 – 05]]</div><div class="what"><b>[[Stage II · Selected teams::Stage II · 入選隊伍]]</b><span>[[About 10 teams get hardware and compute; offline preliminary rounds at validation sites.::約 10 隊取得硬體與算力，並於各驗證站進行線下預賽。]]</span></div></li>
-        <li class="highlight"><div class="date">[[Mid-May 2027::2027/05 中]]</div><div class="what"><b>[[Real-robot final @ GTC Taipei::實機決賽 @ GTC Taipei]]</b><span>[[Finals, workshop, awards and benchmark report.::決賽、工作坊、頒獎與 Benchmark 報告。]]</span></div></li>
+        <li class="highlight"><div class="date">[[Dec 1, 2026::2026/12/1]]</div><div class="what"><b>[[Announcement, registration opens::競賽公告，開放報名]]</b></div></li>
+        <li><div class="date">[[Dec 31, 2026::2026/12/31]]</div><div class="what"><b>[[Registration deadline::報名截止]]</b></div></li>
+        <li><div class="date">[[Feb 28, 2027::2027/2/28]]</div><div class="what"><b>[[Designated course deadline::指定課程完課期限]]</b></div></li>
+        <li><div class="date">[[Mar 13, 2027::2027/3/13]]</div><div class="what"><b>[[Isaac Lab simulation submission &amp; OpenUSD certification deadline::Isaac Lab 模擬賽交件截止及通過 OpenUSD 認證期限]]</b></div></li>
+        <li><div class="date">[[Mar 19, 2027::2027/3/19]]</div><div class="what"><b>[[Top 9 finalist teams announced::公布前 9 強決賽隊伍]]</b></div></li>
+        <li><div class="date">[[Apr 7, 2027::2027/4/7]]</div><div class="what"><b>[[Repechage &amp; wildcard submission deadline::敗部復活暨外卡賽交件截止]]</b></div></li>
+        <li><div class="date">[[Apr 14, 2027::2027/4/14]]</div><div class="what"><b>[[6 teams from repechage &amp; wildcard announced::公布敗部復活暨外卡賽晉級的 6 支隊伍]]</b></div></li>
+        <li><div class="date">[[Mar 19 – May 15, 2027::2027/3/19 – 5/15]]</div><div class="what"><b>[[Top-15 real-robot development and testing::15 強團隊實機開發與測試]]</b></div></li>
+        <li><div class="date">[[May 18, 2027::2027/5/18]]</div><div class="what"><b>[[Final submission deadline::最終交件截止]]</b></div></li>
+        <li class="highlight"><div class="date">[[Late May 2027::2027/5 月底]]</div><div class="what"><b>[[Real-robot final (Taipei, date TBA)::實機決賽（台北，日期另行公告）]]</b></div></li>
       </ul>
     </div>
   </section>
@@ -236,24 +242,24 @@
     <div class="container">
       <div class="section-head reveal">
         <div class="kicker">[[Organized by::辦理單位]]</div>
-        <h2>[[Organizers &amp; sponsors::主辦與贊助單位]]</h2>
+        <h2>[[Organizers &amp; co-organizers::主辦與協辦單位]]</h2>
       </div>
       <h3 class="units-label reveal">[[Organizers::主辦單位]]</h3>
       <div class="org-grid reveal">
-          <div class="org-card"><div class="org-logo"><img src="{{root}}img/logos/uhh.svg" class="uhh" alt="Universität Hamburg" loading="lazy" /></div><b>Universität Hamburg</b><span class="org-uni">[[University of Hamburg, Germany::德國漢堡大學]]</span><span class="org-person">Shang-Ching Liu</span></div>
-          <div class="org-card"><div class="org-logo"><img src="{{root}}img/logos/nthu.png" alt="[[National Tsing Hua University::國立清華大學]]" loading="lazy" /></div><b>NVIDIA-NTHU Joint Innovation Center</b><span class="org-uni">[[National Tsing Hua University::國立清華大學]]</span><span class="org-person">Prof. Min-Chun Hu</span></div>
-          <div class="org-card"><div class="org-logo"><img src="{{root}}img/logos/nycu.png" class="wide" alt="[[NYCU::國立陽明交通大學]]" loading="lazy" /></div><b>NVIDIA-NYCU Innovation Center</b><span class="org-uni">[[National Yang Ming Chiao Tung University::國立陽明交通大學]]</span><span class="org-person">Assoc. Prof. Yi-Ting Chen</span></div>
-          <div class="org-card"><div class="org-logo"><img src="{{root}}img/logos/ntu.png" class="wide" alt="[[National Taiwan University::國立臺灣大學]]" loading="lazy" /></div><b>NVIDIA-NTU Artificial Intelligence Joint Innovation Center</b><span class="org-uni">[[National Taiwan University::國立臺灣大學]]</span><span class="org-person">Prof. Chun-Yi Lee</span></div>
-          <div class="org-card"><div class="org-logo"><img src="{{root}}img/logos/ncku.png" alt="[[National Cheng Kung University::國立成功大學]]" loading="lazy" /></div><b>NVIDIA-NCKU Joint Innovation Office</b><span class="org-uni">[[National Cheng Kung University::國立成功大學]]</span><span class="org-person">Prof. Jen-Wei Huang</span></div>
+          <div class="org-card"><div class="org-logo"><img src="{{root}}img/logos/uhh.svg" class="uhh" alt="Universität Hamburg" loading="lazy" /></div><b>[[Universität Hamburg::德國漢堡大學]]</b><span class="org-uni">[[Germany::Universität Hamburg]]</span><span class="org-person">Shang-Ching Liu</span></div>
+          <div class="org-card"><div class="org-logo"><img src="{{root}}img/logos/nthu.png" alt="[[National Tsing Hua University::國立清華大學]]" loading="lazy" /></div><b>[[NVIDIA-NTHU Joint Innovation Center::NVIDIA－清華大學聯合創新中心]]</b><span class="org-uni">[[National Tsing Hua University::國立清華大學]]</span><span class="org-person">Prof. Min-Chun Hu</span></div>
+          <div class="org-card"><div class="org-logo"><img src="{{root}}img/logos/nycu.png" class="wide" alt="[[NYCU::國立陽明交通大學]]" loading="lazy" /></div><b>[[NVIDIA-NYCU Joint Innovation Center::NVIDIA－陽明交大聯合創新中心]]</b><span class="org-uni">[[National Yang Ming Chiao Tung University::國立陽明交通大學]]</span><span class="org-person">Assoc. Prof. Yi-Ting Chen</span></div>
+          <div class="org-card"><div class="org-logo"><img src="{{root}}img/logos/ntu.png" class="wide" alt="[[National Taiwan University::國立臺灣大學]]" loading="lazy" /></div><b>[[NVIDIA-NTU Artificial Intelligence Joint Innovation Research Center::NVIDIA－臺大人工智慧聯合創新研究中心]]</b><span class="org-uni">[[National Taiwan University::國立臺灣大學]]</span><span class="org-person">Prof. Chun-Yi Lee</span></div>
+          <div class="org-card"><div class="org-logo"><img src="{{root}}img/logos/ncku.png" alt="[[National Cheng Kung University::國立成功大學]]" loading="lazy" /></div><b>[[NVIDIA-NCKU Joint Innovation Office::NVIDIA－成大聯合創新辦公室]]</b><span class="org-uni">[[National Cheng Kung University::國立成功大學]]</span><span class="org-person">Prof. Jen-Wei Huang</span></div>
       </div>
       <div class="sponsor-row reveal">
         <div>
-          <h3 class="units-label">[[Technical sponsor::技術贊助]]</h3>
+          <h3 class="units-label">[[AI technical co-organizer::AI 技術協辦]]</h3>
           <div class="org-card sponsor"><div class="org-logo"><img src="{{root}}img/logos/nvidia.png" alt="NVIDIA" loading="lazy" /></div><span class="org-person">[[Compute, learning content and arms::算力、學習內容與機械臂]]</span></div>
         </div>
         <div>
-          <h3 class="units-label">[[Industry sponsors::產業贊助]]</h3>
-          <div class="org-card sponsor open"><span class="status-pill">[[Now seeking sponsors::招募中]]</span><span class="org-person">[[Jetson and RTX / DGX Spark compute::Jetson 與 RTX／DGX Spark 算力]]</span><a href="{{root}}partners.html">[[Partnership opportunities →::合作方案 →]]</a></div>
+          <h3 class="units-label">[[Executed by::執行單位]]</h3>
+          <div class="org-card sponsor"><div class="org-logo org-name">PTWA</div><span class="org-person">[[Competition operations::愛自造者學習協會]]</span></div>
         </div>
       </div>
     </div>
@@ -265,7 +271,7 @@
       <div class="section-head reveal">
         <div class="kicker">[[Partners &amp; support::合作夥伴與支持]]</div>
         <h2>[[We are looking for sponsors::我們正在招募贊助商]]</h2>
-        <p>[[NVIDIA is our technical sponsor. We welcome more partners, including industry sponsors for Jetson and RTX / DGX Spark compute.::NVIDIA 為本賽事技術贊助。歡迎更多夥伴加入，包括 Jetson 與 RTX／DGX Spark 算力的產業贊助。]]</p>
+        <p>[[NVIDIA is the AI technical co-organizer. We welcome more partners, including industry sponsors for Jetson and RTX / DGX Spark compute.::NVIDIA 為本賽事 AI 技術協辦。歡迎更多夥伴加入，包括 Jetson 與 RTX／DGX Spark 算力的產業贊助。]]</p>
       </div>
       <div class="btn-row reveal">
         <a class="btn btn-outline" href="partners.html">[[Partnership opportunities →::合作方案 →]]</a>
@@ -278,7 +284,7 @@
     <div class="container">
       <div class="cta reveal">
         <h2>[[Ready to build a bimanual robot policy?::準備好打造雙臂機器人策略了嗎？]]</h2>
-        <p>[[Open to university and industry learners. Form a team, learn with the provided materials, and take your policy from simulation to a real robot.::開放大學與產業學習者參加。組隊、使用提供的教材學習，把你的策略從模擬帶到真實機器人上。]]</p>
+        <p>[[Open to university students in Taiwan, no entry fee. Form a team of 2–6, complete the designated courses, and take your policy from simulation to a real robot. Registration closes Dec 31, 2026.::開放台灣大專院校學生參加，免報名費。2 至 6 人組隊、完成指定課程，把你的策略從模擬帶到真實機器人上。報名截止 2026/12/31。]]</p>
         <div class="btn-row">
           <a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSem-YT2w8azXeOMeV2HodeXUucm6FGNrucRZqqLgX75U6WFmA/viewform" target="_blank" rel="noopener">[[Register now →::立即報名 →]]</a>
           <a class="btn btn-ghost" href="register.html">[[How to register::報名方式]]</a>

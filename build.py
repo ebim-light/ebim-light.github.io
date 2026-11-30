@@ -15,7 +15,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 SITE_URL = 'https://ebim-lite.github.io/'
 GA_ID = 'G-GD01VQ840G'  # Google Analytics 4 measurement ID (G-XXXXXXXXXX); empty = no tracking
-ASSET_VERSION = '13'
+ASSET_VERSION = '14'
 
 LANGS = {
     'en': {'dir': '', 'root': '', 'html_lang': 'en', 'idx': 0},
@@ -26,14 +26,14 @@ LANGS = {
 PAGES = {
     'home': ('index.html',
              '[[EBiM-Lite 2026 · Embodied Bimanual Manipulation Robot Competition::EBiM-Lite 2026 · 具身雙臂機器人競賽]]',
-             '[[EBiM-Lite 2026 is a bimanual robot competition for university teams: two SO-101 arms on a TurtleBot 4, NVIDIA Isaac Sim pre-selection and a real-robot final at GTC Taipei.'
-             '::EBiM-Lite 2026 是給大學團隊的雙臂機器人競賽：TurtleBot 4 搭載兩支 SO-101 機械臂，先以 NVIDIA Isaac Sim 模擬初選，再到 GTC Taipei 實機決賽。]]'),
+             '[[EBiM-Lite 2026 is a robot competition for university students in Taiwan: train a mobile robot with two SO-101 arms in NVIDIA Isaac Lab, then compete in the real-robot final in Taipei. Registration Dec 1–31, 2026, no entry fee.'
+             '::EBiM-Lite 2026 是為台灣大專院校學生舉辦的雙臂機器人競賽：先在 NVIDIA Isaac Lab 模擬初選，前 15 隊取得實體機器人並於台北參加實機決賽。2026/12/1–12/31 報名，免報名費。]]'),
     'competition': ('competition.html', '[[Competition::競賽內容]] · EBiM-Lite 2026',
-                    '[[EBiM-Lite 2026 tracks, scoring rules, robot platform, arena, submission and awards.::EBiM-Lite 2026 賽道、計分規則、機器人平台、場地、提交方式與獎項。]]'),
+                    '[[EBiM-Lite 2026 eligibility, schedule, course requirement, tracks, scoring rules and prizes.::EBiM-Lite 2026 參賽資格、賽程、指定課程、賽道、計分規則與獎品。]]'),
     'results': ('results.html', '[[Final Results::決賽結果]] · EBiM-Lite 2026',
                 '[[Final results of EBiM-Lite 2026.::EBiM-Lite 2026 決賽結果。]]'),
     'workshop': ('workshop.html', '[[Workshop::工作坊]] · EBiM-Lite 2026',
-                 '[[The EBiM-Lite workshop at GTC Taipei: talks, panel, posters and awards.::GTC Taipei 的 EBiM-Lite 工作坊：演講、座談、海報與頒獎。]]'),
+                 '[[The EBiM-Lite workshop at the real-robot final in Taipei.::台北實機決賽的 EBiM-Lite 工作坊。]]'),
     'resources': ('resources.html', '[[Learning & Compute::學習與算力]] · EBiM-Lite 2026',
                   '[[Training courses and computing resources for EBiM-Lite 2026 teams.::EBiM-Lite 2026 隊伍可使用的訓練課程與算力資源。]]'),
     'register': ('register.html', '[[Register::報名]] · EBiM-Lite 2026',
@@ -56,7 +56,7 @@ NAV = [
         ('[[Key Themes::核心主題]]', 'index.html#themes'),
         ('[[Platform::競賽平台]]', 'index.html#platform'),
         ('[[Important Dates::重要日期]]', 'index.html#dates'),
-        ('[[Organizers & Sponsors::主辦與贊助單位]]', 'index.html#organizers'),
+        ('[[Organizers::主辦與協辦單位]]', 'index.html#organizers'),
     ]),
     ('[[Competition::競賽]]', 'competition.html', 'competition', [
         ('[[Why This Benchmark::為什麼辦這個競賽]]', 'competition.html#why'),
@@ -66,12 +66,14 @@ NAV = [
         ('[[Tasks::賽道任務]]', 'competition.html#tracks'),
         ('[[Platform::競賽平台]]', 'competition.html#platform'),
         ('[[Arena::競賽場地]]', 'competition.html#arena'),
-        ('[[Validation Sites::驗證站]]', 'competition.html#sites'),
+        ('[[Real-robot Venues::實機場地]]', 'competition.html#sites'),
         ('[[Architecture::競賽架構]]', 'competition.html#architecture'),
-        ('[[Call for Participation::參賽辦法]]', 'competition.html#participation'),
-        ('[[Get the Code::取得程式碼]]', 'competition.html#code'),
-        ('[[Submission::提交方式]]', 'competition.html#submission'),
-        ('[[Awards & Prizes::獎項]]', 'competition.html#awards'),
+        ('[[Eligibility::參賽資格]]', 'competition.html#participation'),
+        ('[[Course Requirement::完課門檻]]', 'competition.html#courses'),
+        ('[[Timeline::重要時程]]', 'competition.html#timeline'),
+                ('[[Submission::提交方式]]', 'competition.html#submission'),
+        ('[[Prizes::獎品]]', 'competition.html#awards'),
+        ('[[General Rules::一般規定]]', 'competition.html#rules'),
         ('[[Final Results::決賽結果]]', 'results.html'),
     ]),
     ('[[Workshop::工作坊]]', 'workshop.html', 'workshop', [
@@ -127,7 +129,7 @@ FOOTER = '''<footer>
       <div class="cols">
         <div>
           <a class="nav-logo" href="index.html">EBiM<span>-Lite</span> 2026</a>
-          <p style="margin-top:12px">[[Embodied Bimanual Manipulation Competition — Dual SO-101 adaptation. Simulation → Cross-Site Validation → Real-World Evaluation.::具身雙臂操作競賽：雙 SO-101 版本。模擬 → 跨站驗證 → 實機評測。]]</p>
+          <p style="margin-top:12px">[[Embodied Bimanual Manipulation Competition — Dual SO-101 adaptation. Courses → Simulation → Real-robot final.::具身雙臂操作競賽：雙 SO-101 版本。課程 → 模擬 → 實機決賽。]]</p>
         </div>
         <div>
           <h4>[[Pages::頁面]]</h4>
@@ -143,7 +145,7 @@ FOOTER = '''<footer>
         <div>
           <h4>[[People::團隊]]</h4>
           <ul>
-            <li><a href="index.html#organizers">[[Organizers & Sponsors::主辦與贊助單位]]</a></li>
+            <li><a href="index.html#organizers">[[Organizers::主辦與協辦單位]]</a></li>
             <li><a href="partners.html">[[Partners::合作夥伴]]</a></li>
           </ul>
         </div>
@@ -162,7 +164,7 @@ FOOTER = '''<footer>
       <div class="bottom">
         <span>© 2026 [[The EBiM-Lite Organizing Committee::EBiM-Lite 籌備委員會]]</span>
         <span>[[This site uses Google Analytics to count visits.::本網站使用 Google Analytics 統計瀏覽量。]]</span>
-        <span>[[Final at GTC Taipei · May 2027::決賽 · GTC Taipei · 2027 年 5 月]]</span>
+        <span>[[Final in Taipei · Late May 2027::決賽 · 台北 · 2027 年 5 月底]]</span>
       </div>
     </div>
   </footer>'''
