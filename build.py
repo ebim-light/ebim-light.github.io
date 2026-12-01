@@ -255,7 +255,7 @@ def jsonld(page, lang):
         '@context': 'https://schema.org',
         '@type': 'WebSite',
         'name': 'EBiM-Light 2026',
-        'alternateName': ['EBiM-Light', 'EBiM-Lite', 'EBiM Light Challenge 2026',
+        'alternateName': ['EBiM-Light', 'EBiM Light Challenge 2026',
                           '[[Embodied Bimanual Manipulation Competition::具身雙臂操作競賽]]'],
         'url': url,
         'inLanguage': LANGS[lang]['html_lang'],
